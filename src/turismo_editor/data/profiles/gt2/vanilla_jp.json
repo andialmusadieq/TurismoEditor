@@ -1,0 +1,3824 @@
+{
+  "id": "vanilla_jp",
+  "display_name": "GT2 Vanilla — NTSC-J (JP / Asia)",
+  "region": "JP",
+  "text_encoding": "shift_jis",
+  "is_mod": false,
+  "notes": "Retail serials SCPS-10116/10117, SCPS-45457/45458, SCPS-91326/91327, SCAJ-01001/01002. Text encoding uses Shift-JIS fallback pending sample verification. Includes 1263 hash-verified car mappings. Use Tools -> Profile Extractor to import event labels or mod car lists (GT2+/GT2 A-Spec).",
+  "arcade_tracks": [
+    "Rome",
+    "Rome Short",
+    "Rome Night",
+    "Seattle",
+    "Seattle Short",
+    "Super Speedway",
+    "Laguna Seca",
+    "Midfield",
+    "Apricot Hill",
+    "Red Rock Valley",
+    "Tahiti Road",
+    "High Speed Ring",
+    "Autumn Ring",
+    "Trial Mountain",
+    "Deep Forest",
+    "Grand Valley",
+    "Grand Valley East",
+    "Special Stage Route 5",
+    "Clubman Stage Route 5",
+    "Grindelwald",
+    "Test Course"
+  ],
+  "license_labels": {},
+  "cars": {
+    "136vg": {
+      "name": "Placeholder"
+    },
+    "a-6vg": {
+      "name": "A License"
+    },
+    "a-a7r": {
+      "name": "[R]Mazda RX-7 A-spec LM"
+    },
+    "a-emn": {
+      "name": "Mazdaspeed Demio A-spec"
+    },
+    "a-emr": {
+      "name": "[R]Mazdaspeed Demio A-spec"
+    },
+    "a222n": {
+      "name": "Mazda RX-7 GT-Turbo '83"
+    },
+    "a222r": {
+      "name": "[R]Mazda RX-7 GT-Turbo '83"
+    },
+    "a26sn": {
+      "name": "Mazda MX-5 Miata 1.6"
+    },
+    "a26sr": {
+      "name": "[R]Mazda MX-5 Miata 1.6"
+    },
+    "a28bn": {
+      "name": "Mazda RX-7 Type RB '98"
+    },
+    "a28br": {
+      "name": "[R]Mazda RX-7 Type RB '98"
+    },
+    "a28bs": {
+      "name": "[R]Mazda RX-7 Type RB '98"
+    },
+    "a28rn": {
+      "name": "Mazda RX-7 Type R '98"
+    },
+    "a28rr": {
+      "name": "[R]Mazda RX-7 Type R '98"
+    },
+    "a28rs": {
+      "name": "[R]Mazda RX-7 Type R '98"
+    },
+    "a28sn": {
+      "name": "Mazda RX-7 Type RS '98"
+    },
+    "a28sr": {
+      "name": "[R]Mazda RX-7 Type RS '98"
+    },
+    "a28ss": {
+      "name": "[R]Mazda RX-7 Type RS '98"
+    },
+    "a2aan": {
+      "name": "Mazdaspeed AZ-1 A-spec"
+    },
+    "a2abn": {
+      "name": "Mazdaspeed MX-5 Miata B sp."
+    },
+    "a2azn": {
+      "name": "Mazda AZ-1 '91"
+    },
+    "a2bgn": {
+      "name": "Mazda Protegé GT-R '92"
+    },
+    "a2bgr": {
+      "name": "[R]Mazda Protegé GT-R '92"
+    },
+    "a2bin": {
+      "name": "MAZDA Protegé Sedan '89"
+    },
+    "a2bir": {
+      "name": "[R]MAZDA Protegé Sedan '89"
+    },
+    "a2brr": {
+      "name": "[R]Mazda Protegé Rally Car"
+    },
+    "a2bsn": {
+      "name": "Mazda Protegé GT-X '92"
+    },
+    "a2bsr": {
+      "name": "[R]Mazda Protegé GT-X '92"
+    },
+    "a2gcn": {
+      "name": "Mazdaspeed RX-7 GT-C '99"
+    },
+    "a2gcr": {
+      "name": "Delete MAZDA RX-7 GT-C"
+    },
+    "a2gln": {
+      "name": "Mazda Demio GL-X '99"
+    },
+    "a2glr": {
+      "name": "[R]Mazda Demio GL-X '99"
+    },
+    "a2gsn": {
+      "name": "Mazda Demio GL-X Sp. '98"
+    },
+    "a2gsr": {
+      "name": "[R]Mazda Demio GL-X Sp. '98"
+    },
+    "a2l7r": {
+      "name": "[R]Mazda RX-7 GT-C LM"
+    },
+    "a2mkr": {
+      "name": "[R]RE Amemiya Matsukiyo RX-7"
+    },
+    "a2ran": {
+      "name": "Mazdaspeed MX-5 Miata A sp."
+    },
+    "a2rbn": {
+      "name": "Mazda RX-7 Type RB '97"
+    },
+    "a2rbr": {
+      "name": "[R]Mazda RX-7 Type RB '97"
+    },
+    "a2rbs": {
+      "name": "[R]Mazda RX-7 Type RB '97"
+    },
+    "a2rcn": {
+      "name": "Mazdaspeed MX-5 Miata C sp."
+    },
+    "a2rdn": {
+      "name": "Mazda MX-5 Miata 1.8 RS (D-Rights, license)"
+    },
+    "a2rrn": {
+      "name": "Mazda RX-7 RS-R '97"
+    },
+    "a2rrr": {
+      "name": "[R]Mazda RX-7 RS-R '97"
+    },
+    "a2rrs": {
+      "name": "[R]Mazda RX-7 RS-R '97"
+    },
+    "a2rsn": {
+      "name": "Mazda RX-7 Type RS '97"
+    },
+    "a2rsr": {
+      "name": "[R]Mazda RX-7 Type RS '97"
+    },
+    "a2rss": {
+      "name": "[R]Mazda RX-7 Type RS '97"
+    },
+    "a2rzn": {
+      "name": "Mazda RX-7 Type RZ '97"
+    },
+    "a2rzr": {
+      "name": "[R]Mazda RX-7 Type RZ '97"
+    },
+    "a2rzs": {
+      "name": "[R]Mazda RX-7 Type RZ '97"
+    },
+    "a2spn": {
+      "name": "Savanna RX-7 Cabriolet '90"
+    },
+    "a2spr": {
+      "name": "[R]Savanna RX-7 Cabriolet '90"
+    },
+    "a2swn": {
+      "name": "MAZDA 323F S-Wagon '99"
+    },
+    "a2swr": {
+      "name": "[R]MAZDA 323F S-Wagon '99"
+    },
+    "a2vsn": {
+      "name": "Mazda MX-5 Miata 1.8 VS"
+    },
+    "a2vsr": {
+      "name": "[R]Mazda MX-5 Miata 1.8 VS"
+    },
+    "a2vss": {
+      "name": "Delete ROADSTER 1.8l Vs (Small Trophy)"
+    },
+    "acoen": {
+      "name": "Mazda Cosmo Type-E '94"
+    },
+    "acoer": {
+      "name": "[R]Mazda Cosmo Type-E '94"
+    },
+    "acosn": {
+      "name": "Mazda Cosmo Type-S '94"
+    },
+    "acosr": {
+      "name": "[R]Mazda Cosmo Type-S '94"
+    },
+    "ademn": {
+      "name": "Mazda Demio GL-X '97"
+    },
+    "ademr": {
+      "name": "[R]Mazda Demio GL-X '97"
+    },
+    "adgln": {
+      "name": "Mazda Demio GL '97"
+    },
+    "adglr": {
+      "name": "[R]Mazda Demio GL '97"
+    },
+    "adlxn": {
+      "name": "Mazda Demio LX G '97"
+    },
+    "adlxr": {
+      "name": "[R]Mazda Demio LX G '97"
+    },
+    "aebrr": {
+      "name": "MAZDA RX-7 LM EDITION"
+    },
+    "afa7n": {
+      "name": "Mazdaspeed RX-7 A-spec'96"
+    },
+    "afa7r": {
+      "name": "[R]Mazdaspeed RX-7 A-spec'96"
+    },
+    "afb7n": {
+      "name": "Mazda RX-7 Type RB '96"
+    },
+    "afb7r": {
+      "name": "[R]Mazda RX-7 Type RB '96"
+    },
+    "afc7n": {
+      "name": "Mazda RX-7 Infini III '90"
+    },
+    "afc7r": {
+      "name": "[R]Mazda RX-7 Infini III '90"
+    },
+    "afd7n": {
+      "name": "Mazda RX-7 Type RZ '96"
+    },
+    "afd7r": {
+      "name": "[R]Mazda RX-7 Type RZ '96"
+    },
+    "afn7r": {
+      "name": "[R]Mazda RX-7 LM Edition"
+    },
+    "afo7n": {
+      "name": "Mazda RX-7 Type R '91"
+    },
+    "afo7r": {
+      "name": "[R]Mazda RX-7 Type R '91"
+    },
+    "afr7n": {
+      "name": "Mazda RX-7 GT-X '90"
+    },
+    "afr7r": {
+      "name": "[R]Mazda RX-7 GT-X '90"
+    },
+    "afx7n": {
+      "name": "Mazda RX-7 Touring X '96"
+    },
+    "afx7r": {
+      "name": "[R]Mazda RX-7 Touring X '96"
+    },
+    "altsn": {
+      "name": "Mazda 323F Coupe 2000 '93"
+    },
+    "altsr": {
+      "name": "[R]Mazda 323F Coupe 2000 '93"
+    },
+    "aminn": {
+      "name": "Mazda MX-5 Miata '93"
+    },
+    "aminr": {
+      "name": "[R]Mazda MX-5 Miata '93"
+    },
+    "amisn": {
+      "name": "Mazda MX-5 Miata S sp.'93"
+    },
+    "amisr": {
+      "name": "[R]Mazda MX-5 Miata S sp.'93"
+    },
+    "amivn": {
+      "name": "Mazda MX-5 Miata V sp.'93"
+    },
+    "amivr": {
+      "name": "[R]Mazda MX-5 Miata V sp.'93"
+    },
+    "an16n": {
+      "name": "Mazda MX-5 Miata '89"
+    },
+    "an16r": {
+      "name": "[R]Mazda MX-5 Miata '89"
+    },
+    "arodn": {
+      "name": "Mazda MX-5 Miata 1.8 RS"
+    },
+    "arodr": {
+      "name": "[R]Mazda MX-5 Miata 1.8 RS"
+    },
+    "arods": {
+      "name": "Delete (Alternate MX-5 1.8 RS RM)"
+    },
+    "as16n": {
+      "name": "Mazda MX-5 Miata S sp.'92"
+    },
+    "as16r": {
+      "name": "[R]Mazda MX-5 Miata S sp.'92"
+    },
+    "av16n": {
+      "name": "Mazda MX-5 Miata V sp.'90"
+    },
+    "av16r": {
+      "name": "[R]Mazda MX-5 Miata V sp.'90"
+    },
+    "bistn": {
+      "name": "Lister Storm V12"
+    },
+    "bistr": {
+      "name": "[R]Lister Storm V12"
+    },
+    "bj15n": {
+      "name": "Jaguar XJR Vehicle"
+    },
+    "bj22n": {
+      "name": "Jaguar XJ220 GT Race Car"
+    },
+    "bj22r": {
+      "name": "[R]Jaguar XJ220 GT Race Car"
+    },
+    "bjjrr": {
+      "name": "[R]Jaguar XJR15 GT Race Car"
+    },
+    "bjk8n": {
+      "name": "Jaguar XK8 Coupe"
+    },
+    "bjkrn": {
+      "name": "Jaguar XKR Coupe"
+    },
+    "bjxjn": {
+      "name": "Jaguar XJ Sport 3.2"
+    },
+    "bmmgn": {
+      "name": "MGF 1.8i VVC"
+    },
+    "bmmgr": {
+      "name": "[R]MGF 1.8i VVC"
+    },
+    "brm1r": {
+      "name": "[R]Rover Mini 1275S Mark I"
+    },
+    "brmcn": {
+      "name": "Rover Mini Cooper 1.3i"
+    },
+    "brmcr": {
+      "name": "[R]Rover Mini Cooper 1.3i"
+    },
+    "brmin": {
+      "name": "Rover Mini 1.3"
+    },
+    "brmir": {
+      "name": "[R]Rover Mini 1.3"
+    },
+    "bu41n": {
+      "name": "RUF BTR TypeI"
+    },
+    "bu42n": {
+      "name": "RUF BTR TypeII"
+    },
+    "bub2n": {
+      "name": "RUF BTR2"
+    },
+    "buc1n": {
+      "name": "RUF CTR Yellow Bird"
+    },
+    "buc4n": {
+      "name": "Delete (RUF CR4)"
+    },
+    "buc9n": {
+      "name": "RUF CTR 2"
+    },
+    "bucrn": {
+      "name": "RUF CTR 2 Sport"
+    },
+    "buctn": {
+      "name": "RUF RCT"
+    },
+    "bur2n": {
+      "name": "Delete (RUF BR2)"
+    },
+    "bur4n": {
+      "name": "Delete (RUF BR4)"
+    },
+    "but4n": {
+      "name": "Delete (RUF BTR4)"
+    },
+    "buthn": {
+      "name": "RUF Turbo-R"
+    },
+    "bvasn": {
+      "name": "Vauxhall Astra SRi 2.0i 16V"
+    },
+    "bvasr": {
+      "name": "[R]Vauxhall Astra SRi 2.0i 16V"
+    },
+    "bvcdr": {
+      "name": "[R]Vauxhall Calibra Touring car"
+    },
+    "bvcon": {
+      "name": "Vauxhall Corsa Sport 1.6i 16V"
+    },
+    "bviir": {
+      "name": "[R]Vauxhall Tigra Ice Race Car"
+    },
+    "bvtin": {
+      "name": "Vauxhall Tigra 1.6i"
+    },
+    "bvtir": {
+      "name": "[R]Vauxhall Tigra 1.6i"
+    },
+    "bvven": {
+      "name": "Vauxhall Vectra GSi 2.5 V6"
+    },
+    "bvver": {
+      "name": "[R]Vauxhall Vectra GSi 2.5 V6"
+    },
+    "c-30n": {
+      "name": "Camaro Z28 30th Anv. '96"
+    },
+    "c-30r": {
+      "name": "[R]Camaro Z28 30th Anv. '96"
+    },
+    "c427n": {
+      "name": "Corvette 427 Stingray '69"
+    },
+    "c427r": {
+      "name": "[R]Corvette 427 Stingray '69"
+    },
+    "cc67n": {
+      "name": "Corvette Sting Ray '67"
+    },
+    "cc67r": {
+      "name": "[R]Corvette Sting Ray '67"
+    },
+    "cc69n": {
+      "name": "Camaro Z28 '69"
+    },
+    "cc69r": {
+      "name": "[R]Camaro Z28 '69"
+    },
+    "cc82n": {
+      "name": "Corvette Stingray '82"
+    },
+    "cc82r": {
+      "name": "[R]Corvette Stingray '82"
+    },
+    "ccamn": {
+      "name": "Camaro Z28 Coupe '97"
+    },
+    "ccamr": {
+      "name": "[R]Camaro Z28 Coupe '97"
+    },
+    "ccrcn": {
+      "name": "Corvette Coupe '96"
+    },
+    "ccrcr": {
+      "name": "[R]Corvette Coupe '96"
+    },
+    "ccrvn": {
+      "name": "Corvette Grand Sport '96"
+    },
+    "ccrvr": {
+      "name": "[R]Corvette Grand Sport '96"
+    },
+    "ccssn": {
+      "name": "Camaro SS '97"
+    },
+    "ccssr": {
+      "name": "[R]Camaro SS '97"
+    },
+    "czr1n": {
+      "name": "Corvette ZR-1 '95"
+    },
+    "czr1r": {
+      "name": "[R]Corvette ZR-1 '95"
+    },
+    "d-pgr": {
+      "name": "[R]Viper GTS-R"
+    },
+    "d-phr": {
+      "name": "[R]Concept Car LM Edition"
+    },
+    "d2tvr": {
+      "name": "[R]STP Taisan Viper GT"
+    },
+    "dcaen": {
+      "name": "Dodge Avenger"
+    },
+    "dcc1n": {
+      "name": "Dodge Charger"
+    },
+    "dcchn": {
+      "name": "Dodge Challenger"
+    },
+    "dcien": {
+      "name": "Dodge Intrepid"
+    },
+    "dcier": {
+      "name": "[R]Dodge Intrepid"
+    },
+    "dcnan": {
+      "name": "Dodge Neon ACR"
+    },
+    "dcnar": {
+      "name": "[R]Dodge Neon ACR"
+    },
+    "dcnrn": {
+      "name": "Dodge Neon R/T"
+    },
+    "dcnrr": {
+      "name": "[R]Dodge Neon R/T"
+    },
+    "dcphn": {
+      "name": "Dodge Concept Car"
+    },
+    "dcphr": {
+      "name": "[R]Dodge Concept Car"
+    },
+    "dcptn": {
+      "name": "Chrysler Phaeton"
+    },
+    "dcsen": {
+      "name": "Dodge Stratus"
+    },
+    "dvp8r": {
+      "name": "[R]Viper GTS-R Team Oreca"
+    },
+    "dvpgn": {
+      "name": "Viper GTS"
+    },
+    "dvpgr": {
+      "name": "[R]Viper GTS"
+    },
+    "dvprn": {
+      "name": "Viper RT/10"
+    },
+    "dvprr": {
+      "name": "[R]Viper RT/10"
+    },
+    "efcon": {
+      "name": "Ford Cougar"
+    },
+    "efe2n": {
+      "name": "Ford Rs200 Rally Car"
+    },
+    "efesr": {
+      "name": "[R]Ford Escort Rally Car"
+    },
+    "effgn": {
+      "name": "Ford Focus Ghia 2.0i Zetec"
+    },
+    "effwr": {
+      "name": "[R]Ford Focus Rally Car"
+    },
+    "effzn": {
+      "name": "Ford Focus 1.8i Zetec"
+    },
+    "efkan": {
+      "name": "Ford Ka"
+    },
+    "efkar": {
+      "name": "[R]Ford Ka"
+    },
+    "efmon": {
+      "name": "Ford Mondeo GhiaX 2.5i 24V"
+    },
+    "efmor": {
+      "name": "[R]Ford Mondeo GhiaX 2.5i 24V"
+    },
+    "efnon": {
+      "name": "Mercedes-Benz AMG E 55 Early Ver."
+    },
+    "efpun": {
+      "name": "Ford Puma 1.7i Zetec-SE VCT"
+    },
+    "efpur": {
+      "name": "[R]Ford Puma 1.7i Zetec-SE VCT"
+    },
+    "fcr8r": {
+      "name": "[R]Citroen Xsara Rally Car"
+    },
+    "fcs6n": {
+      "name": "Citroen Saxo 1.6i VTS"
+    },
+    "fcs6r": {
+      "name": "[R]Citroen Saxo 1.6i VTS"
+    },
+    "fcsrr": {
+      "name": "[R]Citroen Saxo Rally Car"
+    },
+    "fcx3n": {
+      "name": "Citroen Xantia 3.0i v6"
+    },
+    "fcx8n": {
+      "name": "Citroen Xsara 1.8i 16V"
+    },
+    "fp1rn": {
+      "name": "Peugeot 106 1.6 Rallye"
+    },
+    "fp1rr": {
+      "name": "[R]Peugeot 106 1.6 Rallye"
+    },
+    "fp1sn": {
+      "name": "Peugeot 106 1.6 S16"
+    },
+    "fp1sr": {
+      "name": "[R]Peugeot 106 1.6 S16"
+    },
+    "fp26n": {
+      "name": "Peugeot 206 S16"
+    },
+    "fp26r": {
+      "name": "[R]Peugeot 206 S16"
+    },
+    "fp27n": {
+      "name": "Peugeot 206 S16"
+    },
+    "fp27r": {
+      "name": "[R]Peugeot 206 S16"
+    },
+    "fp2wr": {
+      "name": "[R]Peugeot 206 '99 Rally Car"
+    },
+    "fp2xr": {
+      "name": "[R]Peugeot 206 '99 Rally Car"
+    },
+    "fp36n": {
+      "name": "Peugeot 306 S16"
+    },
+    "fp36r": {
+      "name": "[R]Peugeot 306 S16"
+    },
+    "fp3rr": {
+      "name": "[R]Peugeot 306 Rally Car"
+    },
+    "fp46n": {
+      "name": "Peugeot 406 3.0 V6 Coupe"
+    },
+    "fp4tn": {
+      "name": "Peugeot 406 Sedan"
+    },
+    "fp4tr": {
+      "name": "[R]Peugeot 406 Sedan"
+    },
+    "fp4un": {
+      "name": "Peugeot 406 Sedan"
+    },
+    "fp4ur": {
+      "name": "[R]Peugeot 406 Sedan"
+    },
+    "frc2n": {
+      "name": "Renault Clio 16V"
+    },
+    "frcsn": {
+      "name": "Renault Clio Sport V6 24V"
+    },
+    "frcsr": {
+      "name": "[R]Renault Clio Sport V6 24V"
+    },
+    "frcss": {
+      "name": "[R]Renault Clio Sport V6 24V"
+    },
+    "frf1n": {
+      "name": "Renault Espace F1"
+    },
+    "frl6n": {
+      "name": "Renault Laguna V6"
+    },
+    "frl6r": {
+      "name": "[R]Renault Laguna V6"
+    },
+    "frmgn": {
+      "name": "Renault Megane 2.0 16V"
+    },
+    "frmgr": {
+      "name": "[R]Renault Megane 2.0 16V"
+    },
+    "frmrr": {
+      "name": "[R]Renault Megane Rally Car"
+    },
+    "fv30n": {
+      "name": "Venturi Atlantique 300"
+    },
+    "fv4gn": {
+      "name": "Venturi Atlantique 400GT"
+    },
+    "fv4gr": {
+      "name": "[R]Venturi Atlantique 400GT"
+    },
+    "fv60r": {
+      "name": "[R]Venturi Atlantique 600 LM"
+    },
+    "gaa3n": {
+      "name": "Audi A3"
+    },
+    "gaa4n": {
+      "name": "Audi A4 2.8 quattro"
+    },
+    "gaa4r": {
+      "name": "[R]Audi A4 2.8 quattro"
+    },
+    "gas3n": {
+      "name": "Audi S3"
+    },
+    "gas4n": {
+      "name": "Audi S4"
+    },
+    "gas4r": {
+      "name": "[R]Audi S4"
+    },
+    "gatlr": {
+      "name": "[R]Audi TT LM Edition"
+    },
+    "gattn": {
+      "name": "Audi TT 1.8T quattro"
+    },
+    "gattr": {
+      "name": "[R]Audi TT 1.8T quattro"
+    },
+    "gb0cn": {
+      "name": "BMW 320Ci"
+    },
+    "gb0cr": {
+      "name": "[R]BMW 320Ci"
+    },
+    "gb28n": {
+      "name": "BMW 328i"
+    },
+    "gb2cn": {
+      "name": "BMW 323ti Compact"
+    },
+    "gb52n": {
+      "name": "BMW 528i"
+    },
+    "gb74n": {
+      "name": "BMW 740i"
+    },
+    "gb84n": {
+      "name": "BMW 840Ci"
+    },
+    "gbc3n": {
+      "name": "BMW 323Ci"
+    },
+    "gbc3r": {
+      "name": "[R]BMW 323Ci"
+    },
+    "gbc8n": {
+      "name": "BMW 328Ci"
+    },
+    "gbc8r": {
+      "name": "[R]BMW 328Ci"
+    },
+    "gm16n": {
+      "name": "Mercedes A160 Avantgarde"
+    },
+    "gm20n": {
+      "name": "Mercedes CLK 200 Sport"
+    },
+    "gm32n": {
+      "name": "Mercedes CLK 320 Sport"
+    },
+    "gmc4n": {
+      "name": "Mercedes-Benz AMG C 43"
+    },
+    "gmd2r": {
+      "name": "[R] MERCEDES CLK RACE CAR"
+    },
+    "gme5n": {
+      "name": "Mercedes-Benz AMG E 55"
+    },
+    "gmsdr": {
+      "name": "Delete ([R]Mercedes-Benz C-CLASS Touring Car/Nissan Primera)"
+    },
+    "gmsln": {
+      "name": "Mercedes SLK230 Kompresser"
+    },
+    "gmslr": {
+      "name": "[R]Mercedes SLK230 Kompresser"
+    },
+    "goasn": {
+      "name": "Opel Astra SRi 2.0i 16V"
+    },
+    "goasr": {
+      "name": "[R]Opel Astra SRi 2.0i 16V"
+    },
+    "gocdr": {
+      "name": "[R]Opel Calibra Touring Car"
+    },
+    "gocon": {
+      "name": "Opel Corsa Sport 1.6i 16V"
+    },
+    "goiir": {
+      "name": "[R]Opel Tigra Ice Race Car"
+    },
+    "gotin": {
+      "name": "Opel Tigra 1.6i"
+    },
+    "gotir": {
+      "name": "[R]Opel Tigra 1.6i"
+    },
+    "goven": {
+      "name": "Opel Vectra GSi 2.5 V6"
+    },
+    "gover": {
+      "name": "[R]Opel Vectra GSi 2.5 V6"
+    },
+    "gt--a": {
+      "name": "Small A License"
+    },
+    "gt-an": {
+      "name": "A License"
+    },
+    "gt-bn": {
+      "name": "B License"
+    },
+    "gt-sn": {
+      "name": "S License"
+    },
+    "gt001": {
+      "name": "{Ford} KA +++"
+    },
+    "gtian": {
+      "name": "IA License"
+    },
+    "gtibn": {
+      "name": "IB License"
+    },
+    "gticn": {
+      "name": "IC License"
+    },
+    "gtlbn": {
+      "name": "Bronze GT Logo"
+    },
+    "gtlgn": {
+      "name": "Gold GT Logo"
+    },
+    "gtlsn": {
+      "name": "Silver GT Logo"
+    },
+    "gtnkn": {
+      "name": "Green Smiley"
+    },
+    "gtprz": {
+      "name": "Trophy"
+    },
+    "gv45n": {
+      "name": "Volkswagen Golf 2.3 V5"
+    },
+    "gv45r": {
+      "name": "[R]Volkswagen Golf 2.3 V5"
+    },
+    "gv45s": {
+      "name": "[R]Volkswagen Golf 2.3 V5"
+    },
+    "gv45t": {
+      "name": "[R]Volkswagen Golf 2.3 V5"
+    },
+    "gv46n": {
+      "name": "Volkswagen Golf V6"
+    },
+    "gv46r": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "gv46s": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "gv46t": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "gv48n": {
+      "name": "Volkswagen Golf GTI 1.8T"
+    },
+    "gv48r": {
+      "name": "[R]Volkswagen Golf GTI 1.8T"
+    },
+    "gv48s": {
+      "name": "[R]Volkswagen Golf GTI 1.8T"
+    },
+    "gv48t": {
+      "name": "[R]Volkswagen Golf GTI 1.8T"
+    },
+    "gv4gn": {
+      "name": "Volkswagen Golf GTI"
+    },
+    "gv4gr": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "gv4gs": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "gv4gt": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "gv4rr": {
+      "name": "[R]Volkswagen Golf Rally Car"
+    },
+    "gvbgr": {
+      "name": "[R]Volkswagen New Beetle GT"
+    },
+    "gvlun": {
+      "name": "Volkswagen Lupo 1.4"
+    },
+    "gvlur": {
+      "name": "[R]Volkswagen Lupo 1.4"
+    },
+    "gvnbn": {
+      "name": "Volkswagen New Beetle"
+    },
+    "gvnbr": {
+      "name": "[R]Volkswagen New Beetle"
+    },
+    "gvp6n": {
+      "name": "POLO 1.4 16V"
+    },
+    "h-err": {
+      "name": "[R]Honda del Sol LM Edition"
+    },
+    "h28cn": {
+      "name": "Honda Accord SiR-T '98"
+    },
+    "h28cr": {
+      "name": "[R]Honda Accord SiR-T '98"
+    },
+    "h28wn": {
+      "name": "Honda Accord Wagon SiR'98"
+    },
+    "h28wr": {
+      "name": "[R]Honda Accord Wagon SiR'98"
+    },
+    "h2a0n": {
+      "name": "Acura NSX '91"
+    },
+    "h2a0r": {
+      "name": "[R]Acura NSX '91"
+    },
+    "h2a2n": {
+      "name": "Acura NSX '97"
+    },
+    "h2a2r": {
+      "name": "[R]Acura NSX '97"
+    },
+    "h2acn": {
+      "name": "Honda Accord SiR-T '97"
+    },
+    "h2acr": {
+      "name": "[R]Honda Accord SiR-T '97"
+    },
+    "h2agn": {
+      "name": "ACURA INTEGRA GS"
+    },
+    "h2agr": {
+      "name": "[R]ACURA INTEGRA GS"
+    },
+    "h2ain": {
+      "name": "Acura Integra GS-R"
+    },
+    "h2air": {
+      "name": "[R]Acura Integra GS-R"
+    },
+    "h2aln": {
+      "name": "ACURA INTEGRA LS"
+    },
+    "h2alr": {
+      "name": "[R]ACURA INTEGRA LS"
+    },
+    "h2arn": {
+      "name": "Honda Accord Type R"
+    },
+    "h2arr": {
+      "name": "[R]Honda Accord Type R"
+    },
+    "h2awn": {
+      "name": "Honda Accord Wgn 4WD '97"
+    },
+    "h2awr": {
+      "name": "[R]Honda Accord Wgn 4WD '97"
+    },
+    "h2ben": {
+      "name": "Honda Beat '91"
+    },
+    "h2ber": {
+      "name": "[R]Honda Beat '91"
+    },
+    "h2bfn": {
+      "name": "Honda Beat ver.F '92"
+    },
+    "h2bfr": {
+      "name": "[R]Honda Beat ver.F '92"
+    },
+    "h2bzn": {
+      "name": "Honda Beat ver.Z '94"
+    },
+    "h2bzr": {
+      "name": "[R]Honda Beat ver.Z '94"
+    },
+    "h2car": {
+      "name": "Delete (Castrol Mugen Accord)"
+    },
+    "h2cfn": {
+      "name": "Honda Civic Sedan"
+    },
+    "h2cfr": {
+      "name": "[R]Honda Civic Sedan"
+    },
+    "h2cnr": {
+      "name": "[R]Castrol Mugen NSX GT"
+    },
+    "h2crn": {
+      "name": "Honda Civic Type R '98"
+    },
+    "h2crr": {
+      "name": "[R]Honda Civic Type R '98"
+    },
+    "h2csn": {
+      "name": "Honda Civic 3 Door Si"
+    },
+    "h2csr": {
+      "name": "[R]Honda Civic 3 Door Si"
+    },
+    "h2ign": {
+      "name": "Integra SiR-G(J) '98"
+    },
+    "h2igr": {
+      "name": "[R]Integra SiR-G(J) '98"
+    },
+    "h2irn": {
+      "name": "Integra Type-R 98 Spec (Japan Model/License)"
+    },
+    "h2irr": {
+      "name": "[R]Integra Type-R 98 Spec"
+    },
+    "h2l2r": {
+      "name": "[R]Honda S2000 GT1"
+    },
+    "h2l8n": {
+      "name": "Honda Life T '98"
+    },
+    "h2lin": {
+      "name": "Honda Life T '97"
+    },
+    "h2lon": {
+      "name": "Honda Logo TS '98"
+    },
+    "h2lor": {
+      "name": "[R]Honda Logo TS '98"
+    },
+    "h2m2n": {
+      "name": "Mugen CR-X PRO.2"
+    },
+    "h2man": {
+      "name": "Mugen Accord SIR-T"
+    },
+    "h2mbn": {
+      "name": "Mugen Beat"
+    },
+    "h2mcn": {
+      "name": "Mugen Civic Type-R"
+    },
+    "h2mdn": {
+      "name": "Mugen CR-X PRO.3"
+    },
+    "h2mfn": {
+      "name": "Mugen Civic Ferio"
+    },
+    "h2min": {
+      "name": "Mugen Integra Type-R"
+    },
+    "h2mpn": {
+      "name": "Mugen Prelude Type-S"
+    },
+    "h2msn": {
+      "name": "MUGEN S2000"
+    },
+    "h2mwn": {
+      "name": "Mugen Accord Wagon"
+    },
+    "h2n1r": {
+      "name": "[R]Mobil 1 NSX GT '99"
+    },
+    "h2ncr": {
+      "name": "[R]Castrol Mugen NSX GT '99"
+    },
+    "h2nrr": {
+      "name": "[R]Raybrig NSX GT '99"
+    },
+    "h2ntr": {
+      "name": "[R]Takata NSX GT '99"
+    },
+    "h2prn": {
+      "name": "Honda Prelude"
+    },
+    "h2prr": {
+      "name": "[R]Honda Prelude"
+    },
+    "h2psn": {
+      "name": "Honda Prelude SiR S spec"
+    },
+    "h2psr": {
+      "name": "[R]Honda Prelude SiR S spec"
+    },
+    "h2s2n": {
+      "name": "Honda S2000"
+    },
+    "h2s2r": {
+      "name": "[R]Honda S2000"
+    },
+    "h2s2s": {
+      "name": "[R]Honda S2000"
+    },
+    "h2scn": {
+      "name": "Spoon Civic Type-R"
+    },
+    "h2sin": {
+      "name": "Spoon Integra Type-R"
+    },
+    "h2ssn": {
+      "name": "Spoon S2000"
+    },
+    "h2ztn": {
+      "name": "Honda Z Turbo '98"
+    },
+    "hacsn": {
+      "name": "Honda Accord Sedan '96"
+    },
+    "hacsr": {
+      "name": "[R]Honda Accord Sedan '96"
+    },
+    "hacwn": {
+      "name": "Honda Accord Wagon '96"
+    },
+    "hacwr": {
+      "name": "[R]Honda Accord Wagon '96"
+    },
+    "hairn": {
+      "name": "Acura Integra Type R"
+    },
+    "hairr": {
+      "name": "[R]Acura Integra Type R"
+    },
+    "hcfnn": {
+      "name": "Honda Civic Sedan '96"
+    },
+    "hcfnr": {
+      "name": "[R]Honda Civic Sedan '96"
+    },
+    "hcfon": {
+      "name": "Honda Civic Sedan '93"
+    },
+    "hcfor": {
+      "name": "[R]Honda Civic Sedan '93"
+    },
+    "hcrxn": {
+      "name": "Honda Civic CRX Si '91"
+    },
+    "hcrxr": {
+      "name": "[R]Honda Civic CRX Si '91"
+    },
+    "hcvnn": {
+      "name": "Honda Civic 3 Door '95"
+    },
+    "hcvnr": {
+      "name": "[R]Honda Civic 3 Door '95"
+    },
+    "hcvon": {
+      "name": "Honda Civic 3 Door Si '93"
+    },
+    "hcvor": {
+      "name": "[R]Honda Civic 3 Door Si '93"
+    },
+    "hcvrn": {
+      "name": "Honda Civic Type R '97"
+    },
+    "hcvrr": {
+      "name": "[R]Honda Civic Type R '97"
+    },
+    "hdegn": {
+      "name": "Honda del Sol VGi '95"
+    },
+    "hdegr": {
+      "name": "[R]Honda del Sol VGi '95"
+    },
+    "hdeln": {
+      "name": "Honda del Sol S '93"
+    },
+    "hdelr": {
+      "name": "[R]Honda del Sol S '93"
+    },
+    "hdern": {
+      "name": "Honda del Sol Si '93"
+    },
+    "hderr": {
+      "name": "[R]Honda del Sol Si '93"
+    },
+    "hdesn": {
+      "name": "Honda del Sol SiR '95"
+    },
+    "hdesr": {
+      "name": "[R]Honda del Sol SiR '95"
+    },
+    "hiarn": {
+      "name": "Acura Integra Type-R '95"
+    },
+    "hiarr": {
+      "name": "[R]Acura Integra Type-R '95"
+    },
+    "hiasn": {
+      "name": "Acura Integra GS-R '95"
+    },
+    "hiasr": {
+      "name": "[R]Acura Integra GS-R '95"
+    },
+    "hinrn": {
+      "name": "Integra Type R (J) 95"
+    },
+    "hinrr": {
+      "name": "[R]Integra type R (J) 95"
+    },
+    "hinsn": {
+      "name": "Integra Sir G (j)95"
+    },
+    "hinsr": {
+      "name": "[R]Integra Sir g(j) 95"
+    },
+    "hnann": {
+      "name": "Acura NSX Type S Zero"
+    },
+    "hnanr": {
+      "name": "[R]Acura NSX Type S Zero"
+    },
+    "hnarn": {
+      "name": "Acura NSX '93"
+    },
+    "hnarr": {
+      "name": "[R]Acura NSX '93"
+    },
+    "hnasn": {
+      "name": "Acura NSX Type S"
+    },
+    "hnasr": {
+      "name": "[R]Acura NSX Type S"
+    },
+    "hnsbn": {
+      "name": "NSX (J)"
+    },
+    "hnsbr": {
+      "name": "[R]NSX (J)"
+    },
+    "hnsnn": {
+      "name": "NSX Type S ZERO (J)"
+    },
+    "hnsnr": {
+      "name": "[R]NSX Type S ZERO (J)"
+    },
+    "hnsrn": {
+      "name": "NSX Type R (J) 92"
+    },
+    "hnsrr": {
+      "name": "[R]Nsx Type R (J) 92"
+    },
+    "hnssn": {
+      "name": "NSX TYPE S (J)"
+    },
+    "hnssr": {
+      "name": "[R]NSX TYPE S (J)"
+    },
+    "hnsxn": {
+      "name": "NSX '90 (J)"
+    },
+    "hnsxr": {
+      "name": "[R]NSX '90 (J)"
+    },
+    "hpnen": {
+      "name": "Honda Prelude '96"
+    },
+    "hpner": {
+      "name": "[R]Honda Prelude '96"
+    },
+    "hpnvn": {
+      "name": "Honda Prelude Type-SH"
+    },
+    "hpnvr": {
+      "name": "[R]Honda Prelude Type-SH"
+    },
+    "hpren": {
+      "name": "Honda Prelude Si '93"
+    },
+    "hprer": {
+      "name": "[R]Honda Prelude Si '93"
+    },
+    "hprvn": {
+      "name": "Honda Prelude VTEC '94"
+    },
+    "hprvr": {
+      "name": "[R]Honda Prelude VTEC '94"
+    },
+    "ia45n": {
+      "name": "Alfa 145 2.0 Cloverleaf"
+    },
+    "ia54n": {
+      "name": "Alfa 156 2.5 V6 24V"
+    },
+    "ia54r": {
+      "name": "[R]Alfa 156 2.5 V6 24V"
+    },
+    "ia55n": {
+      "name": "Alfa 155 2.0 TS 16V"
+    },
+    "ia55r": {
+      "name": "[R]Alfa 155 2.0 TS 16V"
+    },
+    "ia56n": {
+      "name": "Alfa 156 2.0 TS 16V"
+    },
+    "ia56r": {
+      "name": "[R]Alfa 156 2.0 TS 16V"
+    },
+    "ia5dr": {
+      "name": "[R]Alfa 155 Touring Car"
+    },
+    "ia63n": {
+      "name": "Alfa 166 3.0 V6 24V"
+    },
+    "ia65n": {
+      "name": "Alfa 166 2.5 V6 24V"
+    },
+    "ia66n": {
+      "name": "Alfa 166 2.0 TS"
+    },
+    "iag4n": {
+      "name": "Alfa GTV 3.0 V6 24V"
+    },
+    "iag4r": {
+      "name": "[R]Alfa GTV 3.0 V6 24V"
+    },
+    "iag6n": {
+      "name": "Alfa GTV 2.0 TS 16V"
+    },
+    "iag6r": {
+      "name": "[R]Alfa GTV 2.0 TS 16V"
+    },
+    "iaspn": {
+      "name": "Alfa Spider 2.0 TS"
+    },
+    "ii50n": {
+      "name": "Fiat 500 '98"
+    },
+    "ii50r": {
+      "name": "[R]Fiat 500 '98"
+    },
+    "ii50s": {
+      "name": "[R]Fiat 500 '98"
+    },
+    "ii60n": {
+      "name": "Fiat 600"
+    },
+    "iiban": {
+      "name": "Fiat Barchetta"
+    },
+    "iictn": {
+      "name": "Fiat Coupe"
+    },
+    "iictr": {
+      "name": "[R]Fiat Coupe"
+    },
+    "iio5n": {
+      "name": "Fiat 500R '75"
+    },
+    "iio5r": {
+      "name": "[R]Fiat 500R '75"
+    },
+    "iipun": {
+      "name": "Fiat Punto"
+    },
+    "iipur": {
+      "name": "[R]Fiat Punto"
+    },
+    "ildcn": {
+      "name": "Lancia Delta HF I. Collezione"
+    },
+    "ilden": {
+      "name": "Lancia Delta HF Integrale"
+    },
+    "ildrr": {
+      "name": "[R]Delta HF Integrale Rally Car"
+    },
+    "ildvn": {
+      "name": "Delta HF Integrale Evo."
+    },
+    "ildvr": {
+      "name": "[R]Delta HF Integrale Evo."
+    },
+    "ils4r": {
+      "name": "[R]Lancia Delta S4"
+    },
+    "ilstn": {
+      "name": "Lancia Stratos"
+    },
+    "ilstr": {
+      "name": "[R]Lancia Stratos"
+    },
+    "ily3n": {
+      "name": "Lancia Y 1.2 16V"
+    },
+    "ily3r": {
+      "name": "[R]Lancia Y 1.2 16V"
+    },
+    "io11n": {
+      "name": "Lotus Elise 111S"
+    },
+    "io11r": {
+      "name": "[R]Lotus Elise 111S"
+    },
+    "io13n": {
+      "name": "Lotus Elise 135"
+    },
+    "io13r": {
+      "name": "[R]Lotus Elise 135"
+    },
+    "io19n": {
+      "name": "Lotus Elise 190"
+    },
+    "io19r": {
+      "name": "[R]Lotus Elise 190"
+    },
+    "ioe9n": {
+      "name": "Lotus Elan S2 '90"
+    },
+    "ioeln": {
+      "name": "Lotus Elise"
+    },
+    "ioelr": {
+      "name": "[R]Lotus Elise"
+    },
+    "ioesn": {
+      "name": "Lotus Esprit Sport 350"
+    },
+    "ioeun": {
+      "name": "Lotus Europa"
+    },
+    "ioeur": {
+      "name": "[R]Lotus Europa"
+    },
+    "iogtn": {
+      "name": "Lotus Esprit V8 SE"
+    },
+    "ioisr": {
+      "name": "[R]Lotus Esprit GT1"
+    },
+    "iolln": {
+      "name": "Lotus Elise GT1"
+    },
+    "iollr": {
+      "name": "[R]Lotus Elise GT1"
+    },
+    "iomsn": {
+      "name": "Lotus Motorsport Elise"
+    },
+    "iomsr": {
+      "name": "Delete (Lotus Elise Convertible)"
+    },
+    "ios2n": {
+      "name": "Lotus Elan S2 '64"
+    },
+    "ios2r": {
+      "name": "[R]Lotus Elan S2 '64"
+    },
+    "ios4n": {
+      "name": "Lotus ELAN S4 Sprint '71"
+    },
+    "ios4r": {
+      "name": "[R]Lotus ELAN S4 Sprint '71"
+    },
+    "iosen": {
+      "name": "Lotus Esprit V8 SE"
+    },
+    "k213n": {
+      "name": "Tommykaira m13(StageII)"
+    },
+    "k231n": {
+      "name": "Tommykaira M30 (GTS) '87"
+    },
+    "k232n": {
+      "name": "Tommykaira M30 (GTS-R)'91"
+    },
+    "k233n": {
+      "name": "Tommy kaira R '95"
+    },
+    "k234n": {
+      "name": "Tommy kaira R '99"
+    },
+    "k2z2n": {
+      "name": "Tommykaira ZZII"
+    },
+    "k2z3n": {
+      "name": "Tommykaira ZZIII"
+    },
+    "k2zzn": {
+      "name": "Tommykaira ZZ-S Coupe"
+    },
+    "k2zzr": {
+      "name": "[R]Tommykaira ZZ-S Coupe"
+    },
+    "ld6cn": {
+      "name": "Aston Martin DB6"
+    },
+    "ld7cn": {
+      "name": "Aston Martin DB7 COUPE"
+    },
+    "ld7cr": {
+      "name": "[R]Aston Martin DB7 COUPE"
+    },
+    "ld7vn": {
+      "name": "Aston Martin DB7 VOLANTE"
+    },
+    "ld7vr": {
+      "name": "[R]Aston Martin DB7 VOLANTE"
+    },
+    "ldvan": {
+      "name": "Aston Martin V8 VANTAGE"
+    },
+    "m-tor": {
+      "name": "[R]Mitsubishi FTO LM Edition"
+    },
+    "m2a5r": {
+      "name": "[R]Lancer Evo.V Rally Car '98"
+    },
+    "m2agn": {
+      "name": "Mitsubishi Galant VR-G '99"
+    },
+    "m2agr": {
+      "name": "[R]Mitsubishi Galant VR-G '99"
+    },
+    "m2aln": {
+      "name": "Mitsubishi Galant VR-4 '99"
+    },
+    "m2alr": {
+      "name": "[R]Mitsubishi Galant VR-4 '99"
+    },
+    "m2g2n": {
+      "name": "Lancer Evolution II '94"
+    },
+    "m2g4n": {
+      "name": "Galant Super VR4 '98"
+    },
+    "m2g4r": {
+      "name": "[R]Galant Super VR4 '98"
+    },
+    "m2g5n": {
+      "name": "Lancer Evolution V GSR '98"
+    },
+    "m2g5r": {
+      "name": "[R]Lancer Evolution V GSR '98"
+    },
+    "m2g6n": {
+      "name": "Lancer Evolution VI GSR '99"
+    },
+    "m2g6r": {
+      "name": "[R]Lancer Evolution VI GSR '99"
+    },
+    "m2l4n": {
+      "name": "Legnum Super VR4 '98"
+    },
+    "m2l4r": {
+      "name": "[R]Legnum Super VR4 '98"
+    },
+    "m2lgn": {
+      "name": "Mitsubishi Legnum VR-4 '97"
+    },
+    "m2lgr": {
+      "name": "[R]Mitsubishi Legnum VR-4 '97"
+    },
+    "m2lsn": {
+      "name": "Mitsubishi Legnum ST '97"
+    },
+    "m2lsr": {
+      "name": "[R]Mitsubishi Legnum ST '97"
+    },
+    "m2m5n": {
+      "name": "Mine's Lancer Evolution V"
+    },
+    "m2m7n": {
+      "name": "Mirage Asti ZR '97"
+    },
+    "m2m7r": {
+      "name": "[R]Mirage Asti ZR '97"
+    },
+    "m2m8n": {
+      "name": "Mitsubishi Minica '98"
+    },
+    "m2man": {
+      "name": "Mirage Asti RX-R '98"
+    },
+    "m2mar": {
+      "name": "[R]Mirage Asti RX-R '98"
+    },
+    "m2min": {
+      "name": "Mirage Cyborg-ZR '97"
+    },
+    "m2mir": {
+      "name": "[R]Mirage Cyborg-ZR '97"
+    },
+    "m2mon": {
+      "name": "Mitsubishi Minica Dangan'90"
+    },
+    "m2mrn": {
+      "name": "3000GT Turbo MR"
+    },
+    "m2mrr": {
+      "name": "[R]3000GT Turbo MR"
+    },
+    "m2ngn": {
+      "name": "Mitsubishi Legnum VR-4 '99"
+    },
+    "m2ngr": {
+      "name": "[R]Mitsubishi Legnum VR-4 '99"
+    },
+    "m2nsn": {
+      "name": "Mitsubishi Legnum ST '99"
+    },
+    "m2nsr": {
+      "name": "[R]Mitsubishi Legnum ST '99"
+    },
+    "m2p8n": {
+      "name": "Mitsubishi Pajero Mini '98"
+    },
+    "m2pjn": {
+      "name": "Mitsubishi Pajero Mini '97"
+    },
+    "m2r5n": {
+      "name": "Lancer Evolution V RS '98"
+    },
+    "m2r5r": {
+      "name": "[R]Lancer Evolution V RS '98"
+    },
+    "m2r6n": {
+      "name": "Lancer Evolution VI RS '99"
+    },
+    "m2r6r": {
+      "name": "[R]Lancer Evolution VI RS '99"
+    },
+    "m2srn": {
+      "name": "Mitsubishi 3000GT SL"
+    },
+    "m2srr": {
+      "name": "[R]Mitsubishi 3000GT SL"
+    },
+    "m2tfr": {
+      "name": "[R]Taeivon Trampio FTO '99"
+    },
+    "m2tlr": {
+      "name": "[R]Mitsubishi 3000GT LM '99"
+    },
+    "m2ttn": {
+      "name": "Mitsubishi 3000GT VR-4"
+    },
+    "m2ttr": {
+      "name": "[R]Mitsubishi 3000GT VR-4"
+    },
+    "m2w5r": {
+      "name": "[R]Lancer Evo.V Rally Car '98"
+    },
+    "m2w6r": {
+      "name": "[R]Lancer Evo.VI Rally Car '99"
+    },
+    "mecln": {
+      "name": "Mitsubishi Eclipse"
+    },
+    "meclr": {
+      "name": "[R]Mitsubishi Eclipse"
+    },
+    "mftgn": {
+      "name": "Mitsubishi FTO GR '97"
+    },
+    "mftgr": {
+      "name": "[R]Mitsubishi FTO GR '97"
+    },
+    "mftnn": {
+      "name": "FTO GP Ver.R '97"
+    },
+    "mftnr": {
+      "name": "[R]FTO GP Ver.R '97"
+    },
+    "mfton": {
+      "name": "Mitsubishi FTO GPX '94"
+    },
+    "mftor": {
+      "name": "[R]Mitsubishi FTO GPX '94"
+    },
+    "mftrn": {
+      "name": "Mitsubishi FTO GR '94"
+    },
+    "mftrr": {
+      "name": "[R]Mitsubishi FTO GR '94"
+    },
+    "mftxn": {
+      "name": "Mitsubishi FTO GPX '97"
+    },
+    "mftxr": {
+      "name": "[R]Mitsubishi FTO GPX '97"
+    },
+    "mgagn": {
+      "name": "Mitsubishi Galant VR-G '96"
+    },
+    "mgagr": {
+      "name": "[R]Mitsubishi Galant VR-G '96"
+    },
+    "mgaln": {
+      "name": "Mitsubishi Galant VR-4 '96"
+    },
+    "mgalr": {
+      "name": "[R]Mitsubishi Galant VR-4 '96"
+    },
+    "mgnon": {
+      "name": "Mitsubishi 3000GT SL"
+    },
+    "mgnor": {
+      "name": "[R]Mitsubishi 3000GT SL"
+    },
+    "mgntn": {
+      "name": "3000GT VR-4 Turbo '97"
+    },
+    "mgntr": {
+      "name": "[R]3000GT VR-4 Turbo '97"
+    },
+    "mgoon": {
+      "name": "Mitsubishi 3000GT '92"
+    },
+    "mgoor": {
+      "name": "[R]Mitsubishi 3000GT '92"
+    },
+    "mgotn": {
+      "name": "Mitsubishi 3000GT VR-4"
+    },
+    "mgotr": {
+      "name": "[R]Mitsubishi 3000GT VR-4"
+    },
+    "mgtlr": {
+      "name": "[R]Mitsubishi 3000GT LM"
+    },
+    "mgtmn": {
+      "name": "Mitsubishi 3000GT MR '95"
+    },
+    "mgtmr": {
+      "name": "[R]Mitsubishi 3000GT MR '95"
+    },
+    "mgton": {
+      "name": "Mitsubishi 3000GT SL"
+    },
+    "mgtor": {
+      "name": "[R]Mitsubishi 3000GT SL"
+    },
+    "mgttn": {
+      "name": "3000GT VR-4 Turbo '95"
+    },
+    "mgttr": {
+      "name": "[R]3000GT VR-4 Turbo '95"
+    },
+    "mlnnn": {
+      "name": "Lancer EvolutionIV GSR '96"
+    },
+    "mlnnr": {
+      "name": "[R]Lancer EvolutionIV GSR '96"
+    },
+    "mlnon": {
+      "name": "Lancer EvolutionIII GSR '95"
+    },
+    "mlnor": {
+      "name": "[R]Lancer EvolutionIII GSR '95"
+    },
+    "mlrnr": {
+      "name": "[R]Lancer Evo. IV Rally Car"
+    },
+    "mlror": {
+      "name": "[R]Lancer Evo. Iii Rally Car"
+    },
+    "mmgon": {
+      "name": "Mirage Cyborg R '92"
+    },
+    "mmgor": {
+      "name": "[R]Mirage Cyborg R '92"
+    },
+    "mmgrn": {
+      "name": "Mirage Asti RX '96"
+    },
+    "mmgrr": {
+      "name": "[R]Mirage Asti RX '96"
+    },
+    "n-00n": {
+      "name": "Nismo 400R"
+    },
+    "n-00r": {
+      "name": "[R]Nismo 400R"
+    },
+    "n-18n": {
+      "name": "Nissan Sileighty"
+    },
+    "n-18r": {
+      "name": "[R]Nissan Sileighty"
+    },
+    "n-63f": {
+      "name": "Renault Espace F1"
+    },
+    "n-mns": {
+      "name": "ALCYONE SVX S4"
+    },
+    "n033e": {
+      "name": "Ford Focus Ghia 2.0i Zetec"
+    },
+    "n0yjh": {
+      "name": "HONDA CIVIC FERIO SiR '93"
+    },
+    "n0ynh": {
+      "name": "HONDA CIVIC SiR-II (EG) '93"
+    },
+    "n16ns": {
+      "name": "ALCYONE SVX Version L"
+    },
+    "n180n": {
+      "name": "240SX Fastback Type X '96"
+    },
+    "n180r": {
+      "name": "[R]240SX Fastback Type X '96"
+    },
+    "n18nn": {
+      "name": "240SX Fastback Type X '96"
+    },
+    "n18nr": {
+      "name": "[R]240SX Fastback Type X '96"
+    },
+    "n18sn": {
+      "name": "240SX Fastback Type S '96"
+    },
+    "n18sr": {
+      "name": "[R]240SX Fastback Type S '96"
+    },
+    "n1j3e": {
+      "name": "Ford Focus 1.8i Zetec"
+    },
+    "n230n": {
+      "name": "Skyline Turbo RS-X '84"
+    },
+    "n230r": {
+      "name": "[R]Skyline Turbo RS-X '84"
+    },
+    "n231n": {
+      "name": "Skyline GTS-R(R31) '87"
+    },
+    "n231r": {
+      "name": "[R]Skyline GTS-R(R31) '87"
+    },
+    "n234n": {
+      "name": "Skyline 25GT Turbo(R34)"
+    },
+    "n234r": {
+      "name": "[R]Skyline 25GT Turbo(R34)"
+    },
+    "n239r": {
+      "name": "[R]Nissan R390 GT1 '97"
+    },
+    "n23nn": {
+      "name": "Nissan R390GT1 RoadCar'97"
+    },
+    "n23sr": {
+      "name": "[R]R30 Silhouette Foumula"
+    },
+    "n23zr": {
+      "name": "[R]Nissan 300ZX-GTS GT '97"
+    },
+    "n240r": {
+      "name": "[R]Nissan R390 GT1 '98"
+    },
+    "n24nn": {
+      "name": "Nissan R390GT1 RoadCar'98"
+    },
+    "n24pn": {
+      "name": "Nismo 400R PreceidingModel"
+    },
+    "n24rn": {
+      "name": "Skyline GT-R(R34) '99"
+    },
+    "n24rr": {
+      "name": "[R]Skyline GT-R(R34) '99"
+    },
+    "n24rs": {
+      "name": "[R]Skyline GT-R(R34) '99"
+    },
+    "n24vn": {
+      "name": "Skyline GT-R V-spec(R34)"
+    },
+    "n24vr": {
+      "name": "[R]Skyline GT-R V-spec(R34)"
+    },
+    "n24vs": {
+      "name": "[R]Skyline GT-R V-spec(R34)"
+    },
+    "n24zn": {
+      "name": "Datsun 240Z 240ZG(J) '71"
+    },
+    "n24zr": {
+      "name": "[R]Datsun 240Z 240ZG(J) '71"
+    },
+    "n260n": {
+      "name": "Stagea 260RS Nismo"
+    },
+    "n270n": {
+      "name": "Nismo 270R"
+    },
+    "n271n": {
+      "name": "Skyline GT-R(KPGC10) '71"
+    },
+    "n271r": {
+      "name": "[R]Skyline GT-R(KPGC10) '71"
+    },
+    "n280n": {
+      "name": "Skyline 280 Type MR"
+    },
+    "n280r": {
+      "name": "[R]Skyline 280 Type MR"
+    },
+    "n284n": {
+      "name": "Nissan Stagea RS FourV '98"
+    },
+    "n284r": {
+      "name": "[R]Nissan Stagea RS FourV '98"
+    },
+    "n28gn": {
+      "name": "Nissan Stagea 260RS '98"
+    },
+    "n28gr": {
+      "name": "[R]Nissan Stagea 260RS '98"
+    },
+    "n2cun": {
+      "name": "Nissan Cube X '98"
+    },
+    "n2cur": {
+      "name": "[R]Nissan Cube X '98"
+    },
+    "n2d3r": {
+      "name": "[R]HKS R33 Drag GT-R"
+    },
+    "n2d8r": {
+      "name": "[R]HKS Drag 180SX"
+    },
+    "n2dsr": {
+      "name": "[R]Daisin Silvia GT '99"
+    },
+    "n2g7r": {
+      "name": "[R]Zexel Skyline GT '97"
+    },
+    "n2gcr": {
+      "name": "[R]Calsonic Skyline GT '99"
+    },
+    "n2gkr": {
+      "name": "[R]Kure R33 GT '97"
+    },
+    "n2gpr": {
+      "name": "[R]Pennzoil Nismo GT-R GT'99"
+    },
+    "n2gur": {
+      "name": "[R]Unisia Jecs Skyline GT '99"
+    },
+    "n2gzr": {
+      "name": "[R]Arta Zexel Skyline GT '99"
+    },
+    "n2ksn": {
+      "name": "Nissan 240SX K'S Aero '98"
+    },
+    "n2ksr": {
+      "name": "[R]Nissan 240SX K'S Aero '98"
+    },
+    "n2m2n": {
+      "name": "Mine's R32.5 Skyline GT-R"
+    },
+    "n2m3n": {
+      "name": "Mine's R33 Skyline GT-R"
+    },
+    "n2m4n": {
+      "name": "Mine's R34 Skyline GT-R"
+    },
+    "n2man": {
+      "name": "Nissan March G# '97"
+    },
+    "n2mar": {
+      "name": "[R]Nissan March G# '97"
+    },
+    "n2mtn": {
+      "name": "Nissan March SuperTurbo'89"
+    },
+    "n2mtr": {
+      "name": "[R]Nissan March SuperTurbo'89"
+    },
+    "n2p1n": {
+      "name": "Nissan Pulsar VZ-R N1 '97"
+    },
+    "n2p1r": {
+      "name": "[R]Nissan Pulsar VZ-R N1 '97"
+    },
+    "n2p2n": {
+      "name": "Nissan Infiniti G20 '98"
+    },
+    "n2p2r": {
+      "name": "[R]Nissan Infiniti G20 '98"
+    },
+    "n2pvn": {
+      "name": "Nissan Pulsar VZ-R '97"
+    },
+    "n2pvr": {
+      "name": "[R]Nissan Pulsar VZ-R '97"
+    },
+    "n2pwn": {
+      "name": "Nissan Primera Wagon '98"
+    },
+    "n2pwr": {
+      "name": "[R]Nissan Primera Wagon '98"
+    },
+    "n2r4n": {
+      "name": "R33 Skyline GT-R 4Door'97"
+    },
+    "n2r4r": {
+      "name": "Delete ([R]R33 Skyline GT-R 4Door'97)"
+    },
+    "n2rnn": {
+      "name": "GT-R Autech Ver. Nismo"
+    },
+    "n2rtn": {
+      "name": "300ZX Ver. R 2by2 Turbo"
+    },
+    "n2rtr": {
+      "name": "[R]300ZX Ver. R 2by2 Turbo"
+    },
+    "n2s4n": {
+      "name": "Nissan Stagea RS FourV '97"
+    },
+    "n2s4r": {
+      "name": "[R]Nissan Stagea RS FourV '97"
+    },
+    "n2sdn": {
+      "name": "Nissan Silvia Spec R Aero (D-Rights, license)"
+    },
+    "n2sgn": {
+      "name": "Nissan Stagea 260RS '97"
+    },
+    "n2sgr": {
+      "name": "[R]Nissan Stagea 260RS '97"
+    },
+    "n2skn": {
+      "name": "Nissan Silvia Spec R '99"
+    },
+    "n2skr": {
+      "name": "[R]Nissan Silvia Spec R '99"
+    },
+    "n2snn": {
+      "name": "Nissan Sunny VZ-R '98"
+    },
+    "n2snr": {
+      "name": "[R]Nissan Sunny VZ-R '98"
+    },
+    "n2sqn": {
+      "name": "Nissan Silvia Spec S '99"
+    },
+    "n2sqr": {
+      "name": "[R]Nissan Silvia Spec S '99"
+    },
+    "n2stn": {
+      "name": "300ZX Ver. S 2seater Turbo"
+    },
+    "n2str": {
+      "name": "[R]300ZX Ver. S 2seater Turbo"
+    },
+    "n2sxn": {
+      "name": "Nissan Silvia Spec R Aero"
+    },
+    "n2sxr": {
+      "name": "[R]Nissan Silvia Spec R Aero"
+    },
+    "n2syn": {
+      "name": "Nissan Silvia Spec S Aero"
+    },
+    "n2syr": {
+      "name": "[R]Nissan Silvia Spec S Aero"
+    },
+    "n2xsr": {
+      "name": "[R]Zanavi Arta Silvia GT '99"
+    },
+    "n2zrn": {
+      "name": "300ZX Ver. R 2by2 '98"
+    },
+    "n2zrr": {
+      "name": "[R]300ZX Ver. R 2by2 '98"
+    },
+    "n2zsn": {
+      "name": "300ZX Ver. S 2seater '98"
+    },
+    "n2zsr": {
+      "name": "[R]300ZX Ver. S 2seater '98"
+    },
+    "n3--n": {
+      "name": "NISMO 400R"
+    },
+    "n3-ft": {
+      "name": "[R][R][R]COURSE BG"
+    },
+    "n36-n": {
+      "name": "R32 SKYLINE GT-R '89"
+    },
+    "n432n": {
+      "name": "Skyline GTS4(R32) '91"
+    },
+    "n432r": {
+      "name": "[R]Skyline GTS4(R32) '91"
+    },
+    "n4iza": {
+      "name": "MAZDA DEMIO GL '97"
+    },
+    "n54zs": {
+      "name": "LEGACY Touring Wagon GT '93"
+    },
+    "n54zu": {
+      "name": "Plymouth GTX"
+    },
+    "n72jv": {
+      "name": "TVR Chimaera 4.0"
+    },
+    "n75fi": {
+      "name": "Lotus ELISE 111S"
+    },
+    "n76fv": {
+      "name": "TVR Speed 12"
+    },
+    "n77-n": {
+      "name": "R32 SKYLINE GT-R V spec"
+    },
+    "n77-u": {
+      "name": "Vector M12"
+    },
+    "n787n": {
+      "name": "Z Ver.S 2by2 Twin Turbo '94"
+    },
+    "n7ijv": {
+      "name": "TVR Chimaera 4.5"
+    },
+    "n7inf": {
+      "name": "Citroen Xantia 3.0i v6"
+    },
+    "n7k-b": {
+      "name": "Jaguar XJR Vehicle"
+    },
+    "n7l-a": {
+      "name": "EUNOS ROADSTER '89"
+    },
+    "n7lfi": {
+      "name": "Lotus ELISE 135"
+    },
+    "n7mfa": {
+      "name": "EUNOS ROADSTER S sp. '92"
+    },
+    "n7mfn": {
+      "name": "NISSAN S14 SILVIA K's '96"
+    },
+    "n7n-a": {
+      "name": "EUNOS ROADSTER V sp. '90"
+    },
+    "n7o7n": {
+      "name": "FAIRLADY Z Ver.S 2seater. '94"
+    },
+    "n7v-n": {
+      "name": "Sil Eighty"
+    },
+    "n7ynf": {
+      "name": "Citroen Xsara 1.8i 16V"
+    },
+    "n7z7a": {
+      "name": "efini RX-7 Touring X '96"
+    },
+    "n8k7b": {
+      "name": "Jaguar XJ Sport 3.2"
+    },
+    "n92jt": {
+      "name": "TOYOTA CHASER Tourer V"
+    },
+    "n987n": {
+      "name": "FAIRLADY Z Ver.S 2by2 '94"
+    },
+    "nax3n": {
+      "name": "Nissan 300ZX 2-seater"
+    },
+    "nax3r": {
+      "name": "[R]Nissan 300ZX 2-seater"
+    },
+    "naxsn": {
+      "name": "Nissan 300ZX Turbo"
+    },
+    "naxsr": {
+      "name": "[R]Nissan 300ZX Turbo"
+    },
+    "naxvn": {
+      "name": "Nissan 300ZX 2+2"
+    },
+    "naxvr": {
+      "name": "[R]Nissan 300ZX 2+2"
+    },
+    "nb4-b": {
+      "name": "Jaguar XJ220 GT Race Car"
+    },
+    "nb7-n": {
+      "name": "R32 SKYLINE GT-R V spec II"
+    },
+    "nblvf": {
+      "name": "Peugeot 206 GTi"
+    },
+    "nbmfn": {
+      "name": "NISSAN S13 SILVIA K's '91"
+    },
+    "nbwfc": {
+      "name": "Corvette 427 Stingray '69"
+    },
+    "nby-g": {
+      "name": "BMW 328i"
+    },
+    "ne14n": {
+      "name": "{Nissan} 200 SX 95"
+    },
+    "ne14r": {
+      "name": "[R] {Nissan}200 SX 95"
+    },
+    "ne15n": {
+      "name": "{Nissan}200 SX 98"
+    },
+    "ne15r": {
+      "name": "[R] {Nissan}200 SX 98"
+    },
+    "nep2n": {
+      "name": "Nissan Infiniti G20 '98"
+    },
+    "nep2r": {
+      "name": "[R]Nissan Infiniti G20 '98"
+    },
+    "nf--c": {
+      "name": "CAMARO Z28 30th Anv."
+    },
+    "nf0fn": {
+      "name": "R32 SKYLINE GTS4"
+    },
+    "nf5-n": {
+      "name": "R32 SKYLINE GT-R NISMO"
+    },
+    "nf6-n": {
+      "name": "R32 SKYLINE GT-R '91"
+    },
+    "nf6vn": {
+      "name": "R32 SKYLINE GTS-t Type M"
+    },
+    "nf7-f": {
+      "name": "Venturi Atlantique 300"
+    },
+    "nfkvn": {
+      "name": "NISMO GT-R LM"
+    },
+    "nflvf": {
+      "name": "Peugeot 306 S16"
+    },
+    "nfm-n": {
+      "name": "R33 SKYLINE GT-R"
+    },
+    "nfmfu": {
+      "name": "Shelby GT350 '66"
+    },
+    "nfmvn": {
+      "name": "R33 SKYLINE GTS25t Type M"
+    },
+    "nfn-n": {
+      "name": "R33 SKYLINE GT-R V spec"
+    },
+    "nj3-u": {
+      "name": "Ford GT40"
+    },
+    "njlvf": {
+      "name": "Peugeot 406 3.0 V6 Coupe"
+    },
+    "njn-g": {
+      "name": "Volkswagen Golf V6"
+    },
+    "njz3e": {
+      "name": "Ford Ka"
+    },
+    "nk7-f": {
+      "name": "Venturi Atlantique 400GT"
+    },
+    "nk7-g": {
+      "name": "Volkswagen Golf GTI"
+    },
+    "nl33n": {
+      "name": "Nismo GT-R LM Road Car"
+    },
+    "nl33r": {
+      "name": "[R]Nismo GT-R LM Road Car"
+    },
+    "nm32n": {
+      "name": "Skyline GTS25 Type S(R32)"
+    },
+    "nm32r": {
+      "name": "[R]Skyline GTS25 Type S(R32)"
+    },
+    "nn2-g": {
+      "name": "BMW 528i"
+    },
+    "nn2fv": {
+      "name": "TVR Chimaera 5.0"
+    },
+    "nn32n": {
+      "name": "Skyline GT-R NISMO(R32)"
+    },
+    "nn32r": {
+      "name": "[R]Skyline GT-R NISMO(R32)"
+    },
+    "nn6fu": {
+      "name": "Shelby GT500 '68"
+    },
+    "nnm3f": {
+      "name": "Renault Laguna V6"
+    },
+    "no6zg": {
+      "name": "Gold medal"
+    },
+    "nolji": {
+      "name": "Lotus ELISE GT1"
+    },
+    "np2za": {
+      "name": "MAZDA DEMIO LX G '97"
+    },
+    "nplon": {
+      "name": "Nissan Pulsar GTi-R '91"
+    },
+    "nplor": {
+      "name": "[R]Nissan Pulsar GTi-R '91"
+    },
+    "nplrr": {
+      "name": "[R]Nissan Pulsar Rally Car"
+    },
+    "nprin": {
+      "name": "Nissan Infiniti G20 2.0Te'96"
+    },
+    "nprir": {
+      "name": "[R]Nissan Infiniti G20 2.0Te'96"
+    },
+    "npron": {
+      "name": "Nissan Infiniti G20 2.0Te'91"
+    },
+    "npror": {
+      "name": "[R]Nissan Infiniti G20 2.0Te'91"
+    },
+    "nq13n": {
+      "name": "Nissan Silvia Q's 1800cc '88"
+    },
+    "nq13r": {
+      "name": "[R]Nissan Silvia Q's 1800cc '88"
+    },
+    "nq14n": {
+      "name": "Nissan 240SX Q's '95"
+    },
+    "nq14r": {
+      "name": "[R]Nissan 240SX Q's '95"
+    },
+    "nq15n": {
+      "name": "Nissan 240SX Q's Aero '97"
+    },
+    "nq15r": {
+      "name": "[R]Nissan 240SX Q's Aero '97"
+    },
+    "nq23n": {
+      "name": "Nissan Silvia Q's 2000cc '91"
+    },
+    "nq23r": {
+      "name": "[R]Nissan Silvia Q's 2000cc '91"
+    },
+    "nr02n": {
+      "name": "Skyline GT-R(R32) '89"
+    },
+    "nr02r": {
+      "name": "[R]Skyline GT-R(R32) '89"
+    },
+    "nr32n": {
+      "name": "Skyline GT-R(R32) '91"
+    },
+    "nr32r": {
+      "name": "[R]Skyline GT-R(R32) '91"
+    },
+    "nr33n": {
+      "name": "Skyline GT-R(R33) '95"
+    },
+    "nr33r": {
+      "name": "[R]Skyline GT-R(R33) '95"
+    },
+    "nr34n": {
+      "name": "Skyline GT-R(R33) '97"
+    },
+    "nr34r": {
+      "name": "[R]Skyline GT-R(R33) '97"
+    },
+    "nryfc": {
+      "name": "CAMARO '69 Z28"
+    },
+    "nrz3u": {
+      "name": "MUSTANG GT '99"
+    },
+    "ns13n": {
+      "name": "Nissan Silvia K's 1800cc '88"
+    },
+    "ns13r": {
+      "name": "[R]Nissan Silvia K's 1800cc '88"
+    },
+    "ns14n": {
+      "name": "Nissan 240SX K's '95"
+    },
+    "ns14r": {
+      "name": "[R]Nissan 240SX K's '95"
+    },
+    "ns15n": {
+      "name": "Nissan 240SX K's Aero '96"
+    },
+    "ns15r": {
+      "name": "[R]Nissan 240SX K's Aero '96"
+    },
+    "ns23n": {
+      "name": "Nissan Silvia K's 2000cc '91"
+    },
+    "ns23r": {
+      "name": "[R]Nissan Silvia K's 2000cc '91"
+    },
+    "ns63b": {
+      "name": "Rover Mini 1.3"
+    },
+    "ns63f": {
+      "name": "Renault Megane 2.0 16V Coupe"
+    },
+    "nsz3e": {
+      "name": "Ford Mondeo GhiaX 2.5i 24V"
+    },
+    "nt32n": {
+      "name": "Skyline GTS-t Type M(R32)"
+    },
+    "nt32r": {
+      "name": "[R]Skyline GTS-t Type M(R32)"
+    },
+    "nt33n": {
+      "name": "Skyline GTS25t TypeM(R33)"
+    },
+    "nt33r": {
+      "name": "[R]Skyline GTS25t TypeM(R33)"
+    },
+    "nv12n": {
+      "name": "Skyline GT-R Vspec(R32)"
+    },
+    "nv12r": {
+      "name": "[R]Skyline GT-R Vspec(R32)"
+    },
+    "nv22n": {
+      "name": "Skyline GT-R Vspec II(R32)"
+    },
+    "nv22r": {
+      "name": "[R]Skyline GT-R Vspec II(R32)"
+    },
+    "nv33n": {
+      "name": "Skyline GT-R Vsp.(R33) '95"
+    },
+    "nv33r": {
+      "name": "[R]Skyline GT-R Vsp.(R33) '95"
+    },
+    "nv34n": {
+      "name": "Skyline GT-R Vsp.(R33) '97"
+    },
+    "nv34r": {
+      "name": "[R]Skyline GT-R Vsp.(R33) '97"
+    },
+    "nvi-g": {
+      "name": "BMW 740i"
+    },
+    "nvyjd": {
+      "name": "Dodge NEON ACR"
+    },
+    "nwmzg": {
+      "name": "Smiley"
+    },
+    "nwz3e": {
+      "name": "Mercedes-Benz AMG E55"
+    },
+    "nwzjm": {
+      "name": "MITSUBISHI GTO SR '97"
+    },
+    "nx2vl": {
+      "name": "Aston Martin DB7 VOLANTE"
+    },
+    "nx5zh": {
+      "name": "HONDA PRELUDE TYPE-S '96"
+    },
+    "nz-vn": {
+      "name": "NISSAN 180SX Type X '95"
+    },
+    "nz2fc": {
+      "name": "CORVETTE '82"
+    },
+    "nzi-g": {
+      "name": "BMW 840Ci"
+    },
+    "nzx2n": {
+      "name": "300ZX Ver.S 2by2 Turbo '94"
+    },
+    "nzx2r": {
+      "name": "[R]300ZX Ver.S 2by2 Turbo '94"
+    },
+    "nzx3n": {
+      "name": "Nissan Z Ver.S 2seater. '94"
+    },
+    "nzx3r": {
+      "name": "[R]Nissan Z Ver.S 2seater. '94"
+    },
+    "nzxsn": {
+      "name": "Z Ver.S 2seater Turbo '94"
+    },
+    "nzxsr": {
+      "name": "[R]Z Ver.S 2seater Turbo '94"
+    },
+    "nzxvn": {
+      "name": "FAIRLADY Z Ver.S 2by2 '94"
+    },
+    "nzxvr": {
+      "name": "[R]FAIRLADY Z Ver.S 2by2 '94"
+    },
+    "nzz3a": {
+      "name": "efini RX-7 Type R '91"
+    },
+    "q2m2n": {
+      "name": "Daihatsu Move SR-XX '97"
+    },
+    "q2m2r": {
+      "name": "[R]Daihatsu Move SR-XX '97"
+    },
+    "q2m4n": {
+      "name": "Daihatsu Move SR-XX '97"
+    },
+    "q2m4r": {
+      "name": "[R]Daihatsu Move SR-XX '97"
+    },
+    "q2m8n": {
+      "name": "Daihatsu Move SR-XX '98"
+    },
+    "q2m8r": {
+      "name": "[R]Daihatsu Move SR-XX '98"
+    },
+    "q2mcn": {
+      "name": "Daihatsu Move Aero-C '98"
+    },
+    "q2mcr": {
+      "name": "[R]Daihatsu Move Aero-C '98"
+    },
+    "q2min": {
+      "name": "Daihatsu Midget II D-type"
+    },
+    "q2mon": {
+      "name": "Daihatsu Mira TR-XX '90"
+    },
+    "q2mor": {
+      "name": "[R]Daihatsu Mira TR-XX '90"
+    },
+    "q2mvn": {
+      "name": "Daihatsu Move CX '95"
+    },
+    "q2mvr": {
+      "name": "[R]Daihatsu Move CX '95"
+    },
+    "q2o4n": {
+      "name": "Daihatsu Opti C. S. '97"
+    },
+    "q2o4r": {
+      "name": "[R]Daihatsu Opti C. S. '97"
+    },
+    "q2oen": {
+      "name": "Daihatsu Opti Aero. Beex'98"
+    },
+    "q2opn": {
+      "name": "Daihatsu Opti C. S. '97"
+    },
+    "q2opr": {
+      "name": "[R]Daihatsu Opti C. S. '97"
+    },
+    "q2s4n": {
+      "name": "Daihatsu Storia CX(4WD) '98"
+    },
+    "q2s4r": {
+      "name": "[R]Daihatsu Storia CX(4WD) '98"
+    },
+    "q2sgn": {
+      "name": "Delete {[R]Daihatsu Storia Rally Car Early Ver.}"
+    },
+    "q2sgr": {
+      "name": "[R]Daihatsu Storia Rally Car"
+    },
+    "q2stn": {
+      "name": "Daihatsu Storia CX(2WD) '98"
+    },
+    "q2str": {
+      "name": "[R]Daihatsu Storia CX(2WD) '98"
+    },
+    "q2ten": {
+      "name": "Daihatsu Terios Kid Aero.'98"
+    },
+    "q2trn": {
+      "name": "Daihatsu Mira TR '98"
+    },
+    "q2trr": {
+      "name": "[R]Daihatsu Mira TR '98"
+    },
+    "q2txn": {
+      "name": "Daihatsu Mira TX '98"
+    },
+    "q2txr": {
+      "name": "[R]Daihatsu Mira TX '98"
+    },
+    "q2x4n": {
+      "name": "Daihatsu Storia X4 '98"
+    },
+    "q2x4r": {
+      "name": "[R]Daihatsu Storia X4 '98"
+    },
+    "q2xrr": {
+      "name": "[R]Daihatsu Storia Rally Car"
+    },
+    "r-mns": {
+      "name": "[R]ALCYONE SVX S4"
+    },
+    "r0yjh": {
+      "name": "[R]HONDA CIVIC FERIO SiR '93"
+    },
+    "r0ynh": {
+      "name": "[R]HONDA CIVIC SiR-II (EG) '93"
+    },
+    "r133e": {
+      "name": "[R]Ford Focus RALLY CAR"
+    },
+    "r16ns": {
+      "name": "[R]ALCYONE SVX Version L"
+    },
+    "r3--n": {
+      "name": "[R]NISMO 400R"
+    },
+    "r36-n": {
+      "name": "[R]R32 SKYLINE GT-R '89"
+    },
+    "r4iza": {
+      "name": "[R]MAZDA DEMIO GL '97"
+    },
+    "r54zs": {
+      "name": "[R]LEGACY Touring Wagon GT '93"
+    },
+    "r75fi": {
+      "name": "[R]Lotus ELISE 111S"
+    },
+    "r76fv": {
+      "name": "[R]TVR Speed 12"
+    },
+    "r77-n": {
+      "name": "[R]R32 SKYLINE GT-R V spec"
+    },
+    "r787n": {
+      "name": "[R]Z Ver.S 2by2 Twin Turbo '94"
+    },
+    "r7l-a": {
+      "name": "[R]EUNOS ROADSTER '89"
+    },
+    "r7lfi": {
+      "name": "[R]Lotus ELISE 135"
+    },
+    "r7mfa": {
+      "name": "[R]EUNOS ROADSTER S sp. '92"
+    },
+    "r7mfn": {
+      "name": "[R]NISSAN S14 SILVIA K's '96"
+    },
+    "r7n-a": {
+      "name": "[R]EUNOS ROADSTER V sp. '90"
+    },
+    "r7o7n": {
+      "name": "[R]FAIRLADY Z Ver.S 2seater. '94"
+    },
+    "r7v-n": {
+      "name": "[R]Sil Eighty"
+    },
+    "r7z7a": {
+      "name": "[R]efini RX-7 Touring X '96"
+    },
+    "r92jt": {
+      "name": "[R]TOYOTA CHASER Tourer V"
+    },
+    "r987n": {
+      "name": "[R]FAIRLADY Z Ver.S 2by2 '94"
+    },
+    "rb4-b": {
+      "name": "[R]Jaguar XJ220 GT Race Car"
+    },
+    "rb7-n": {
+      "name": "[R]R32 SKYLINE GT-R V spec II"
+    },
+    "rblvf": {
+      "name": "[R]Peugeot 206 GTi"
+    },
+    "rbmfn": {
+      "name": "[R]NISSAN S13 SILVIA K's '91"
+    },
+    "rbwfc": {
+      "name": "[R]Corvette 427 Stingray '69"
+    },
+    "rc5jg": {
+      "name": "[R]Opel Tigra Ice Race Car"
+    },
+    "rc73b": {
+      "name": "[R]Vauxhall Tigra Ice Race Car"
+    },
+    "rcn-u": {
+      "name": "[R]Vector M12 LM Edition"
+    },
+    "rd5vf": {
+      "name": "[R]Peugeot 206 '99 RALLY CAR"
+    },
+    "rf--c": {
+      "name": "[R]CAMARO Z28 30th Anv."
+    },
+    "rf0fn": {
+      "name": "[R]R32 SKYLINE GTS4"
+    },
+    "rf5-n": {
+      "name": "[R]R32 SKYLINE GT-R NISMO"
+    },
+    "rf6-n": {
+      "name": "[R]R32 SKYLINE GT-R '91"
+    },
+    "rf6vn": {
+      "name": "[R]R32 SKYLINE GTS-t Type M"
+    },
+    "rfkvn": {
+      "name": "[R]NISMO GT-R LM"
+    },
+    "rflvf": {
+      "name": "[R]Peugeot 306 S16"
+    },
+    "rfm-n": {
+      "name": "[R]R33 SKYLINE GT-R"
+    },
+    "rfmfu": {
+      "name": "[R]Shelby GT350 '66"
+    },
+    "rfmvn": {
+      "name": "[R]R33 SKYLINE GTS25t Type M"
+    },
+    "rfn-n": {
+      "name": "[R]R33 SKYLINE GT-R V spec"
+    },
+    "rj3-u": {
+      "name": "[R]Ford GT40"
+    },
+    "rj4vu": {
+      "name": "[R]Ford GT40 Mark III Race Car"
+    },
+    "rjn-g": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "rjz3e": {
+      "name": "[R]Ford Ka"
+    },
+    "rk7-f": {
+      "name": "[R]Venturi Atlantique 400GT"
+    },
+    "rk7-g": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "rkj-u": {
+      "name": "[R]Ford GT40"
+    },
+    "rnm3f": {
+      "name": "[R]Renault Laguna V6"
+    },
+    "rolji": {
+      "name": "[R]Lotus ELISE GT1"
+    },
+    "rp2za": {
+      "name": "[R]MAZDA DEMIO LX G '97"
+    },
+    "rr63b": {
+      "name": "[R]Rover Mini 1275S Mark I"
+    },
+    "rr7-f": {
+      "name": "[R]Venturi Atlantique 600 LM"
+    },
+    "rryfc": {
+      "name": "[R]CAMARO '69 Z28"
+    },
+    "rs63b": {
+      "name": "[R]Rover Mini 1.3"
+    },
+    "rs63f": {
+      "name": "[R]Renault Megane 2.0 16V Coupe"
+    },
+    "rsz3e": {
+      "name": "[R]Ford Mondeo GhiaX 2.5i 24V"
+    },
+    "rvyjd": {
+      "name": "[R]Dodge NEON ACR"
+    },
+    "rvz3a": {
+      "name": "[R]RX-7 LM Edition"
+    },
+    "rwzjm": {
+      "name": "[R]MITSUBISHI GTO SR '97"
+    },
+    "rx2vl": {
+      "name": "[R]Aston Martin DB7 VOLANTE"
+    },
+    "rx5zh": {
+      "name": "[R]HONDA PRELUDE TYPE-S '96"
+    },
+    "rz-vn": {
+      "name": "[R]NISSAN 180SX Type X '95"
+    },
+    "rz2fc": {
+      "name": "[R]CORVETTE '82"
+    },
+    "rzz3a": {
+      "name": "[R]efini RX-7 Type R '91"
+    },
+    "s222n": {
+      "name": "Impreza 22B Sti Version '98"
+    },
+    "s222r": {
+      "name": "[R]Impreza 22B Sti Version '98"
+    },
+    "s236n": {
+      "name": "Subaru 360"
+    },
+    "s2a6n": {
+      "name": "Impreza typeRA STi Ver.VI"
+    },
+    "s2a6r": {
+      "name": "[R]Impreza typeRA STi Ver.VI"
+    },
+    "s2a6s": {
+      "name": "[R]Impreza typeRA STi Ver.VI"
+    },
+    "s2cir": {
+      "name": "[R]Cusco Subaru Impreza GT'99"
+    },
+    "s2fon": {
+      "name": "Subaru Forester S/tb '97"
+    },
+    "s2for": {
+      "name": "[R]Subaru Forester S/tb '97"
+    },
+    "s2i4n": {
+      "name": "Impreza WRX STi Ver.IV '97"
+    },
+    "s2i4r": {
+      "name": "[R]Impreza WRX STi Ver.IV '97"
+    },
+    "s2i4s": {
+      "name": "[R]Impreza WRX STi Ver.IV '97"
+    },
+    "s2i5n": {
+      "name": "Impreza WRX STi Ver.V '98"
+    },
+    "s2i5r": {
+      "name": "[R]Impreza WRX STi Ver.V '98"
+    },
+    "s2i5s": {
+      "name": "[R]Impreza WRX STi Ver.V '98"
+    },
+    "s2i6n": {
+      "name": "Impreza WRX STi Ver.VI"
+    },
+    "s2i6r": {
+      "name": "[R]Impreza WRX STi Ver.VI"
+    },
+    "s2i6s": {
+      "name": "[R]Impreza WRX STi Ver.VI"
+    },
+    "s2irr": {
+      "name": "[R]Impreza Rally Car '99"
+    },
+    "s2iwn": {
+      "name": "Impreza WRX '97"
+    },
+    "s2iwr": {
+      "name": "[R]Impreza WRX '97"
+    },
+    "s2iws": {
+      "name": "[R]Impreza WRX '97"
+    },
+    "s2lbn": {
+      "name": "Legacy Wgn GT-B Ltd. '97"
+    },
+    "s2lbr": {
+      "name": "[R]Legacy Wgn GT-B Ltd. '97"
+    },
+    "s2lgn": {
+      "name": "Subaru Legacy B4 RSK '98"
+    },
+    "s2lgr": {
+      "name": "[R]Subaru Legacy B4 RSK '98"
+    },
+    "s2lwn": {
+      "name": "Legacy Wgn GT-B '98"
+    },
+    "s2lwr": {
+      "name": "[R]Legacy Wgn GT-B '98"
+    },
+    "s2nin": {
+      "name": "Impreza WRX '98"
+    },
+    "s2nir": {
+      "name": "[R]Impreza WRX '98"
+    },
+    "s2nis": {
+      "name": "[R]Impreza WRX '98"
+    },
+    "s2nwn": {
+      "name": "Impreza Wagon WRX '98"
+    },
+    "s2nwr": {
+      "name": "[R]Impreza Wagon WRX '98"
+    },
+    "s2nws": {
+      "name": "[R]Impreza Wagon WRX '98"
+    },
+    "s2pmn": {
+      "name": "Subaru Pleo RM '98"
+    },
+    "s2psn": {
+      "name": "Subaru Pleo RS '98"
+    },
+    "s2r4n": {
+      "name": "Impreza typeR STi Ver.IV '97"
+    },
+    "s2r4r": {
+      "name": "[R]Impreza typeR STi Ver.IV '97"
+    },
+    "s2r4s": {
+      "name": "[R]Impreza typeR STi Ver.IV '97"
+    },
+    "s2r5n": {
+      "name": "Impreza typeR STi Ver.V '98"
+    },
+    "s2r5r": {
+      "name": "[R]Impreza typeR STi Ver.V '98"
+    },
+    "s2r5s": {
+      "name": "[R]Impreza typeR STi Ver.V '98"
+    },
+    "s2r6n": {
+      "name": "Impreza WRX-R STi Ver.VI"
+    },
+    "s2r6r": {
+      "name": "[R]Impreza WRX-R STi Ver.VI"
+    },
+    "s2r6s": {
+      "name": "[R]Impreza WRX-R STi Ver.VI"
+    },
+    "s2ren": {
+      "name": "Delete {REX Supercharger VX}"
+    },
+    "s2v4n": {
+      "name": "Subaru Vivio RX-RA '97"
+    },
+    "s2v4r": {
+      "name": "[R]Subaru Vivio RX-RA '97"
+    },
+    "s2vin": {
+      "name": "Subaru Vivio RX-R '97"
+    },
+    "s2vir": {
+      "name": "[R]Subaru Vivio RX-R '97"
+    },
+    "s2w4n": {
+      "name": "Impreza Wgn STi Ver.IV '97"
+    },
+    "s2w4r": {
+      "name": "[R]Impreza Wgn STi Ver.IV '97"
+    },
+    "s2w4s": {
+      "name": "[R]Impreza Wgn STi Ver.IV '97"
+    },
+    "s2w5n": {
+      "name": "Impreza Wagon STi Ver.V '98"
+    },
+    "s2w5r": {
+      "name": "[R]Impreza Wagon STi Ver.V '98"
+    },
+    "s2w5s": {
+      "name": "[R]Impreza Wagon STi Ver.V '98"
+    },
+    "s2w6n": {
+      "name": "Impreza Wgn STi Ver. VI"
+    },
+    "s2w6r": {
+      "name": "[R]Impreza Wgn STi Ver. VI"
+    },
+    "s2w6s": {
+      "name": "[R]Impreza Wgn STi Ver. VI"
+    },
+    "s2wwn": {
+      "name": "Impreza Wagon WRX '97"
+    },
+    "s2wwr": {
+      "name": "[R]Impreza Wagon WRX '97"
+    },
+    "s2wws": {
+      "name": "[R]Impreza Wagon WRX '97"
+    },
+    "sipan": {
+      "name": "Impreza WRX '96"
+    },
+    "sipar": {
+      "name": "[R]Impreza WRX '96"
+    },
+    "sipbn": {
+      "name": "Impreza WRX STi Ver.III '96"
+    },
+    "sipbr": {
+      "name": "[R]Impreza WRX STi Ver.III '96"
+    },
+    "sipcn": {
+      "name": "Impreza Wagon WRX '96"
+    },
+    "sipcr": {
+      "name": "[R]Impreza Wagon WRX '96"
+    },
+    "sipdn": {
+      "name": "Impreza Wgn STi Ver.III '96"
+    },
+    "sipdr": {
+      "name": "[R]Impreza Wgn STi Ver.III '96"
+    },
+    "siprn": {
+      "name": "Impreza WRX typeR STi '96"
+    },
+    "siprr": {
+      "name": "[R]Impreza WRX typeR STi '96"
+    },
+    "sipsn": {
+      "name": "Impreza WRX STi Ver.II '95"
+    },
+    "sipsr": {
+      "name": "[R]Impreza WRX STi Ver.II '95"
+    },
+    "siptn": {
+      "name": "Impreza Wagon STi Ver.II '95"
+    },
+    "siptr": {
+      "name": "[R]Impreza Wagon STi Ver.II '95"
+    },
+    "sipwn": {
+      "name": "Impreza Wagon WRX '94"
+    },
+    "sipwr": {
+      "name": "[R]Impreza Wagon WRX '94"
+    },
+    "sipxr": {
+      "name": "[R]Impreza Rally Car"
+    },
+    "sipzn": {
+      "name": "Impreza WRX '94"
+    },
+    "sipzr": {
+      "name": "[R]Impreza WRX '94"
+    },
+    "sirbr": {
+      "name": "[R]Subaru Impreza Rally Car '96"
+    },
+    "sjn-g": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "sk7-g": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "slgan": {
+      "name": "Legacy TouringWgn GT-B'96"
+    },
+    "slgar": {
+      "name": "[R]Legacy TouringWgn GT-B'96"
+    },
+    "slgbn": {
+      "name": "Legacy Touring Sedan RS '96"
+    },
+    "slgbr": {
+      "name": "[R]Legacy Touring Sedan RS '96"
+    },
+    "slgnn": {
+      "name": "Legacy Touring Sports RS '93"
+    },
+    "slgnr": {
+      "name": "[R]Legacy Touring Sports RS '93"
+    },
+    "slgwn": {
+      "name": "Legacy Touring Wgn GT '93"
+    },
+    "slgwr": {
+      "name": "[R]Legacy Touring Wgn GT '93"
+    },
+    "ssv4n": {
+      "name": "Subaru SVX S4 '95"
+    },
+    "ssv4r": {
+      "name": "[R]Subaru SVX S4 '95"
+    },
+    "ssvxn": {
+      "name": "Subaru SVX Lsi '95"
+    },
+    "ssvxr": {
+      "name": "[R]Subaru SVX Lsi '95"
+    },
+    "t-rdn": {
+      "name": "TRD3000GT"
+    },
+    "t-rdr": {
+      "name": "[R]TRD3000GT"
+    },
+    "t002n": {
+      "name": "[R][R][R]COURSE BG"
+    },
+    "t211n": {
+      "name": "Toyota MR2 1600G-Ltd.'86"
+    },
+    "t211r": {
+      "name": "[R]Toyota MR2 1600G-Ltd.'86"
+    },
+    "t22dn": {
+      "name": "TRD2000GT"
+    },
+    "t22gn": {
+      "name": "Toyota 2000GT GT '68"
+    },
+    "t22gr": {
+      "name": "[R]Toyota 2000GT GT '68"
+    },
+    "t22hn": {
+      "name": "Toyota 2000GT GT '68"
+    },
+    "t22hr": {
+      "name": "[R]Toyota 2000GT GT '68"
+    },
+    "t261n": {
+      "name": "Toyota Starlet Turbo S '82"
+    },
+    "t261r": {
+      "name": "[R]Toyota Starlet Turbo S '82"
+    },
+    "t271n": {
+      "name": "Toyota Starlet Turbo S '87"
+    },
+    "t271r": {
+      "name": "[R]Toyota Starlet Turbo S '87"
+    },
+    "t285n": {
+      "name": "Toyota Celica GT-Four '88"
+    },
+    "t285r": {
+      "name": "[R]Toyota Celica GT-Four '88"
+    },
+    "t286r": {
+      "name": "[R]BP Apex Kraft Trueno GT"
+    },
+    "t28rr": {
+      "name": "[R]Toyota Celica Rally Car (ST165)"
+    },
+    "t291n": {
+      "name": "Toyota Altezza RS200 '98"
+    },
+    "t291r": {
+      "name": "[R]Toyota Altezza RS200 '98"
+    },
+    "t292n": {
+      "name": "Lexus IS"
+    },
+    "t292r": {
+      "name": "[R]Lexus IS"
+    },
+    "t29lr": {
+      "name": "[R]Toyota Altezza LM Edition"
+    },
+    "t29nn": {
+      "name": "Toyota Altezza 280T"
+    },
+    "t29nr": {
+      "name": "[R]Toyota Altezza 280T"
+    },
+    "t2a1n": {
+      "name": "Toyota Aristo 3.0V '91"
+    },
+    "t2a1r": {
+      "name": "[R]Toyota Aristo 3.0V '91"
+    },
+    "t2a3n": {
+      "name": "Toyota Aristo V300 '97"
+    },
+    "t2a3r": {
+      "name": "[R]Toyota Aristo V300 '97"
+    },
+    "t2c3n": {
+      "name": "Toyota Celica '97"
+    },
+    "t2c3r": {
+      "name": "[R]Toyota Celica '97"
+    },
+    "t2c4n": {
+      "name": "Toyota Celica GT-Four '91"
+    },
+    "t2c4r": {
+      "name": "[R]Toyota Celica GT-Four '91"
+    },
+    "t2can": {
+      "name": "Toyota Caldina GT-T '97"
+    },
+    "t2car": {
+      "name": "[R]Toyota Caldina GT-T '97"
+    },
+    "t2cdn": {
+      "name": "XYR Detroit Show Ver.'99"
+    },
+    "t2cen": {
+      "name": "Toyota Celica E.S.Ver. '99"
+    },
+    "t2cer": {
+      "name": "[R]Toyota Celica E.S.Ver. '99"
+    },
+    "t2clr": {
+      "name": "[R]Toyota Celica Rally Car (ZZT230)"
+    },
+    "t2cmn": {
+      "name": "Toyota Celica M.S.Ver. '99"
+    },
+    "t2cmr": {
+      "name": "[R]Toyota Celica M.S.Ver. '99"
+    },
+    "t2con": {
+      "name": "Toyota Celica GT-R '91"
+    },
+    "t2cor": {
+      "name": "[R]Toyota Celica GT-R '91"
+    },
+    "t2crn": {
+      "name": "Celica GT-Four RC '91"
+    },
+    "t2crr": {
+      "name": "[R]Celica GT-Four RC '91"
+    },
+    "t2cwr": {
+      "name": "[R]Toyota Corolla Rally Car '97"
+    },
+    "t2cxr": {
+      "name": "[R]Toyota Corolla Rally Car '98"
+    },
+    "t2cyn": {
+      "name": "Toyota Celica SS-II '99"
+    },
+    "t2cyr": {
+      "name": "[R]Toyota Celica SS-II '99"
+    },
+    "t2g1n": {
+      "name": "Toyota GT-ONE Road Ver."
+    },
+    "t2g8r": {
+      "name": "[R]Toyota GT-ONE '98"
+    },
+    "t2g9r": {
+      "name": "[R]Toyota GT-ONE '99"
+    },
+    "t2h8r": {
+      "name": "[R]Toyota GT-ONE '98"
+    },
+    "t2h9r": {
+      "name": "[R]Toyota GT-ONE '99"
+    },
+    "t2isn": {
+      "name": "Lexus IS 200"
+    },
+    "t2isr": {
+      "name": "[R]Lexus IS 200"
+    },
+    "t2lgn": {
+      "name": "Lexus GS 400"
+    },
+    "t2lgr": {
+      "name": "[R]Lexus GS 400"
+    },
+    "t2lsn": {
+      "name": "Lexus SC 400"
+    },
+    "t2lsr": {
+      "name": "[R]Lexus SC 400"
+    },
+    "t2lvn": {
+      "name": "Toyota Corolla Levin '98"
+    },
+    "t2lvr": {
+      "name": "[R]Toyota Corolla Levin '98"
+    },
+    "t2m2n": {
+      "name": "Toyota MR2 GT-S '98"
+    },
+    "t2m2r": {
+      "name": "[R]Toyota MR2 GT-S '98"
+    },
+    "t2mgn": {
+      "name": "Toyota MR2 G-Limited '98"
+    },
+    "t2mgr": {
+      "name": "[R]Toyota MR2 G-Limited '98"
+    },
+    "t2mmr": {
+      "name": "[R]Momo Corse Apex MR2 GT"
+    },
+    "t2msn": {
+      "name": "Toyota MR-S S Edition '99"
+    },
+    "t2msr": {
+      "name": "[R]Toyota MR-S S Edition '99"
+    },
+    "t2mtn": {
+      "name": "MR-S Motor Show Ver."
+    },
+    "t2o3n": {
+      "name": "Lexus SC 300"
+    },
+    "t2o3r": {
+      "name": "[R]Lexus SC 300"
+    },
+    "t2prn": {
+      "name": "Toyota PRIUS '97"
+    },
+    "t2prr": {
+      "name": "[R]Toyota PRIUS '97"
+    },
+    "t2rrr": {
+      "name": "[R]Toyota Celica Rally Car (ST185)"
+    },
+    "t2s3n": {
+      "name": "Lexus GS 300"
+    },
+    "t2s3r": {
+      "name": "[R]Lexus GS 300"
+    },
+    "t2scr": {
+      "name": "[R]Castrol Tom's Supra GT"
+    },
+    "t2sdr": {
+      "name": "[R]Denso Sard Supra GT"
+    },
+    "t2sor": {
+      "name": "[R]Cdma One Cerumo Supra GT"
+    },
+    "t2spn": {
+      "name": "Toyota MR Spider '96"
+    },
+    "t2srn": {
+      "name": "Toyota Supra SZ-R '97"
+    },
+    "t2srr": {
+      "name": "[R]Toyota Supra SZ-R '97"
+    },
+    "t2ssn": {
+      "name": "Toyota Supra RZ '97"
+    },
+    "t2ssr": {
+      "name": "[R]Toyota Supra RZ '97"
+    },
+    "t2svn": {
+      "name": "Toyota Starlet Glanza V '98"
+    },
+    "t2svr": {
+      "name": "[R]Toyota Starlet Glanza V '98"
+    },
+    "t2t1n": {
+      "name": "Tom's T111"
+    },
+    "t2t2n": {
+      "name": "Tom's T020"
+    },
+    "t2t8n": {
+      "name": "Tom's Supra"
+    },
+    "t2tan": {
+      "name": "Tom's Angel T01"
+    },
+    "t2trn": {
+      "name": "Toyota Sprinter Trueno '98"
+    },
+    "t2trr": {
+      "name": "[R]Toyota Sprinter Trueno '98"
+    },
+    "t2vzn": {
+      "name": "Toyota Vitz F '99"
+    },
+    "t2vzr": {
+      "name": "[R]Toyota Vitz F '99"
+    },
+    "t2wsr": {
+      "name": "[R]Weds Sport Celica GT"
+    },
+    "t2x3n": {
+      "name": "Chaser TRD Sports X30"
+    },
+    "t2x3r": {
+      "name": "[R]Chaser TRD Sports X30"
+    },
+    "t2xxn": {
+      "name": "Toyota Celica'84"
+    },
+    "t2xxr": {
+      "name": "[R]Toyota Celica'84"
+    },
+    "tcegn": {
+      "name": "Celica GT-Four '95"
+    },
+    "tcegr": {
+      "name": "[R]Celica GT-Four '95"
+    },
+    "tceln": {
+      "name": "Toyota Celica '96"
+    },
+    "tcelr": {
+      "name": "[R]Toyota Celica '96"
+    },
+    "tcerr": {
+      "name": "[R]Toyota Celica Rally Car (ST205)"
+    },
+    "tchsn": {
+      "name": "Toyota Chaser Tourer S '96"
+    },
+    "tchsr": {
+      "name": "[R]Toyota Chaser Tourer S '96"
+    },
+    "tchvn": {
+      "name": "Toyota Chaser Tourer V '96"
+    },
+    "tchvr": {
+      "name": "[R]Toyota Chaser Tourer V '96"
+    },
+    "texvn": {
+      "name": "Toyota Exiv 200GT"
+    },
+    "texvr": {
+      "name": "[R]Toyota Exiv 200GT"
+    },
+    "tjn-g": {
+      "name": "[R]Volkswagen Golf V6"
+    },
+    "tk7-g": {
+      "name": "[R]Volkswagen Golf GTI"
+    },
+    "tlevn": {
+      "name": "Toyota Levin BZG '96"
+    },
+    "tlevr": {
+      "name": "[R]Toyota Levin BZG '96"
+    },
+    "tlv1n": {
+      "name": "Toyota Corolla Levin '83"
+    },
+    "tlv1r": {
+      "name": "[R]Toyota Corolla Levin '83"
+    },
+    "tlvon": {
+      "name": "Toyota Corolla Levin '85"
+    },
+    "tlvor": {
+      "name": "[R]Toyota Corolla Levin '85"
+    },
+    "tm2sn": {
+      "name": "Toyota Mark II Tourer S '92"
+    },
+    "tm2sr": {
+      "name": "[R]Toyota Mark II Tourer S '92"
+    },
+    "tm2vn": {
+      "name": "Toyota Mark II Tourer V '92"
+    },
+    "tm2vr": {
+      "name": "[R]Toyota Mark II Tourer V '92"
+    },
+    "tmr2n": {
+      "name": "Toyota MR2 GT-S '96"
+    },
+    "tmr2r": {
+      "name": "[R]Toyota MR2 GT-S '96"
+    },
+    "tmrln": {
+      "name": "Toyota MR2 G-Limited '96"
+    },
+    "tmrlr": {
+      "name": "[R]Toyota MR2 G-Limited '96"
+    },
+    "tsgtn": {
+      "name": "Toyota Supra (Turbo) '93"
+    },
+    "tsgtr": {
+      "name": "[R]Toyota Supra (Turbo) '93"
+    },
+    "tsoan": {
+      "name": "Toyota Soarer 2.5VVT-i '96"
+    },
+    "tsoar": {
+      "name": "[R]Toyota Soarer 2.5VVT-i '96"
+    },
+    "tsonn": {
+      "name": "Toyota (Turbo) '96"
+    },
+    "tsonr": {
+      "name": "[R]Toyota (Turbo) '96"
+    },
+    "tsoon": {
+      "name": "Toyota Soarer 2.5GT-T '95"
+    },
+    "tsoor": {
+      "name": "[R]Toyota Soarer 2.5GT-T '95"
+    },
+    "tsorn": {
+      "name": "Toyota Supra '96"
+    },
+    "tsorr": {
+      "name": "[R]Toyota Supra '96"
+    },
+    "tsplr": {
+      "name": "[R]Castrol Supra GT"
+    },
+    "tspnn": {
+      "name": "Toyota Supra (Turbo) '97"
+    },
+    "tspnr": {
+      "name": "[R]Toyota Supra (Turbo) '97"
+    },
+    "tspon": {
+      "name": "Supra Twinturbo-R '91"
+    },
+    "tspor": {
+      "name": "[R]Supra Twinturbo-R '91"
+    },
+    "tsprn": {
+      "name": "Toyota Supra '97"
+    },
+    "tsprr": {
+      "name": "[R]Toyota Supra '97"
+    },
+    "tstln": {
+      "name": "Toyota Starlet '96"
+    },
+    "tstlr": {
+      "name": "[R]Toyota Starlet '96"
+    },
+    "ttr1n": {
+      "name": "Toyota Corolla Trueno '83"
+    },
+    "ttr1r": {
+      "name": "[R]Toyota Corolla Trueno '83"
+    },
+    "ttrnn": {
+      "name": "Toyota Trueno BZG '96"
+    },
+    "ttrnr": {
+      "name": "[R]Toyota Trueno BZG '96"
+    },
+    "ttron": {
+      "name": "Toyota Corolla Trueno '85"
+    },
+    "ttror": {
+      "name": "[R]Toyota Corolla Trueno '85"
+    },
+    "uf40n": {
+      "name": "Ford GT40"
+    },
+    "uf40r": {
+      "name": "Delete {[R]Ford GT40}"
+    },
+    "uf4lr": {
+      "name": "[R]Ford GT40 Race Car"
+    },
+    "uf90n": {
+      "name": "Ford GT90"
+    },
+    "ufc9n": {
+      "name": "Mustang SVT Cobra '99"
+    },
+    "ufc9r": {
+      "name": "[R]Mustang SVT Cobra '99"
+    },
+    "ufcrn": {
+      "name": "Mustang SVT Cobra '98"
+    },
+    "ufcrr": {
+      "name": "[R]Mustang SVT Cobra '98"
+    },
+    "ufm9n": {
+      "name": "Mustang GT '99"
+    },
+    "ufmun": {
+      "name": "Mustang GT '98"
+    },
+    "ufs9r": {
+      "name": "[R]Saleen SR Widebody"
+    },
+    "uftan": {
+      "name": "Ford Taurus SHO '99"
+    },
+    "uftar": {
+      "name": "[R]Ford Taurus SHO '99"
+    },
+    "ul40r": {
+      "name": "Delete {[R]Ford GT40 Mark III Race Car}"
+    },
+    "ulcun": {
+      "name": "Plymouth Cuda '70"
+    },
+    "ulgxn": {
+      "name": "Plymouth GTX"
+    },
+    "ulpsn": {
+      "name": "Plymouth PT Spyder"
+    },
+    "ulrrn": {
+      "name": "Plymouth Muscle Car"
+    },
+    "ulsbn": {
+      "name": "Plymouth Superbird"
+    },
+    "um67n": {
+      "name": "Mercury Cougar XR-7 '67"
+    },
+    "umcon": {
+      "name": "Mercury Cougar '99"
+    },
+    "us35n": {
+      "name": "Shelby GT350"
+    },
+    "us35r": {
+      "name": "[R]Shelby GT350"
+    },
+    "us36n": {
+      "name": "Shelby GT350 '66"
+    },
+    "us36r": {
+      "name": "[R]Shelby GT350 '66"
+    },
+    "us50n": {
+      "name": "Shelby GT500KR"
+    },
+    "us51n": {
+      "name": "Shelby GT500 '68"
+    },
+    "usccr": {
+      "name": "[R]Shelby Cobra Coupe"
+    },
+    "uscon": {
+      "name": "Shelby Cobra '67"
+    },
+    "uss1n": {
+      "name": "Shelby Series 1"
+    },
+    "uv12n": {
+      "name": "Vector M12"
+    },
+    "uv2lr": {
+      "name": "[R]Vector M12 LM Edition"
+    },
+    "uvw8n": {
+      "name": "Wiegert Vector W8 Twin Turbo"
+    },
+    "v-rbr": {
+      "name": "[R]TVR Cerbera LM Edition"
+    },
+    "vc50n": {
+      "name": "TVR Chimaera 5.0"
+    },
+    "vce5n": {
+      "name": "TVR Cerbera 4.5"
+    },
+    "vce5r": {
+      "name": "[R]TVR Cerbera 4.5"
+    },
+    "vch2n": {
+      "name": "TVR Chimaera 4.0"
+    },
+    "vch5n": {
+      "name": "TVR Chimaera 4.5"
+    },
+    "vcrbn": {
+      "name": "TVR Cerbera 4.2"
+    },
+    "vcrbr": {
+      "name": "[R]TVR Cerbera 4.2"
+    },
+    "vcs6n": {
+      "name": "TVR Cerbera Speed 6"
+    },
+    "vcs6r": {
+      "name": "[R]TVR Cerbera Speed 6"
+    },
+    "vgr5n": {
+      "name": "TVR Griffith 500"
+    },
+    "vgr5r": {
+      "name": "[R]TVR Griffith 500"
+    },
+    "vgrfn": {
+      "name": "TVR Griffith Blackpool B340"
+    },
+    "vgrfr": {
+      "name": "[R]TVR Griffith Blackpool B340"
+    },
+    "vs12n": {
+      "name": "TVR Speed 12"
+    },
+    "vs12r": {
+      "name": "[R]TVR Speed 12"
+    },
+    "vst6n": {
+      "name": "TVR Tuscan Speed 6"
+    },
+    "vst6r": {
+      "name": "[R]TVR Tuscan Speed 6"
+    },
+    "x2a8n": {
+      "name": "Suzuki Alto Works RS/Z '98"
+    },
+    "x2a8r": {
+      "name": "[R]Suzuki Alto Works RS/Z '98"
+    },
+    "x2aln": {
+      "name": "Suzuki Alto Works RS/X '90"
+    },
+    "x2alr": {
+      "name": "[R]Suzuki Alto Works RS/X '90"
+    },
+    "x2asn": {
+      "name": "Suzuki Alto Works SportsLtd."
+    },
+    "x2asr": {
+      "name": "[R]Suzuki Alto Works SportsLtd."
+    },
+    "x2azn": {
+      "name": "Suzuki Alto Works RS/Z '97"
+    },
+    "x2azr": {
+      "name": "[R]Suzuki Alto Works RS/Z '97"
+    },
+    "x2cpn": {
+      "name": "Suzuki Capcino '95"
+    },
+    "x2cpr": {
+      "name": "[R]Suzuki Capcino '95"
+    },
+    "x2cur": {
+      "name": "[R]Cultus Pikes Peak Version"
+    },
+    "x2esr": {
+      "name": "[R]Escudo Pikes Peak Version"
+    },
+    "x2ksn": {
+      "name": "Suzuki Kei S '98"
+    },
+    "x2son": {
+      "name": "Suzuki Selvo Mode SR-Four"
+    },
+    "x2w8n": {
+      "name": "Suzuki Wagon R RR '98"
+    },
+    "x2w8r": {
+      "name": "[R]Suzuki Wagon R RR '98"
+    },
+    "x2wfn": {
+      "name": "Suzuki Wagon R '97"
+    },
+    "x2wfr": {
+      "name": "[R]Suzuki Wagon R '97"
+    },
+    "x2wrn": {
+      "name": "Suzuki Wagon R '95"
+    },
+    "x2wrr": {
+      "name": "[R]Suzuki Wagon R '95"
+    },
+    "x2wsn": {
+      "name": "Suzuki Wagon R Aero RS'97"
+    },
+    "x2wsr": {
+      "name": "[R]Suzuki Wagon R Aero RS'97"
+    }
+  },
+  "events": {}
+}
