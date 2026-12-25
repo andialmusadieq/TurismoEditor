@@ -170,9 +170,10 @@ class CardBrowserTab(QWidget):
         self._set_card_buttons(True, is_card)
 
         self.table.setRowCount(len(container.entries))
-        has_animation = any(
-            self._populate_row(container, row, entry) for row, entry in enumerate(container.entries)
-        )
+        has_animation = False
+        for row, entry in enumerate(container.entries):
+            if self._populate_row(container, row, entry):
+                has_animation = True
         if has_animation and self.isVisible():
             self._anim_timer.start()
         else:
