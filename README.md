@@ -2,6 +2,18 @@
 
 Desktop save game editor and PS1 memory card tool for **Gran Turismo 1 & 2**, built with Python and PySide6.
 
+**Download:** Grab the latest standalone Windows executable from [GitHub Releases](https://github.com/andialmusadieq/TurismoEditor/releases).
+
+## Screenshots
+
+| GT2 Garage (Dark) | GT2 Overview & Career (Light) |
+| --- | --- |
+| ![GT2 Garage Editor in Dark theme](docs/screenshots/gt2-garage-dark.png) | ![GT2 Overview and Career Dashboard in Light theme](docs/screenshots/gt2-overview-light.png) |
+
+| GT2 Events & Arcade (Dark) | PS1 Memory Card Browser (GT1 + GT2) |
+| --- | --- |
+| ![GT2 Events and Arcade Editor in Dark theme](docs/screenshots/gt2-events-dark.png) | ![PS1 Memory Card Browser showing GT2 and GT1 saves side by side](docs/screenshots/memory-card-dark.png) |
+
 ## Features
 
 - **Gran Turismo 2 (US / EU / JP):**
