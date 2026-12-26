@@ -87,7 +87,7 @@ class ThemePalette:
     event_last_bg: str
     event_last_fg: str
     event_last_brd: str
-    # Sidebar tile accents (crisp monochrome/steel matching GT2 Pause Menu)
+    # Sidebar tile accents (monochrome/steel matching GT2 Pause Menu)
     tile_overview: str
     tile_garage: str
     tile_licenses: str
@@ -176,7 +176,7 @@ GT2_DARK = ThemePalette(
     event_last_bg="#24272E",
     event_last_fg="#C8CDD8",
     event_last_brd="#4B505C",
-    # Sidebar icons (crisp monochrome console style)
+    # Sidebar icons (monochrome console style)
     tile_overview="#F7F8FA",
     tile_garage="#F7F8FA",
     tile_licenses="#F7F8FA",

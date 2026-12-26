@@ -79,7 +79,7 @@ class ProfileExtractorDialog(QDialog):
         root.addWidget(id_group)
 
         # 2. Disc inspector
-        disc_group = QGroupBox("Step 1 (Optional) — Inspect PS1 Disc Image (.iso / .bin / .cue)")
+        disc_group = QGroupBox("Step 1 (Optional): Inspect PS1 Disc Image (.iso / .bin / .cue)")
         disc_lay = QHBoxLayout(disc_group)
         self.disc_path_edit = QLineEdit()
         self.disc_path_edit.setPlaceholderText("Select a legal GT1/GT2 disc dump...")
@@ -90,7 +90,7 @@ class ProfileExtractorDialog(QDialog):
         root.addWidget(disc_group)
 
         # 3. Mapping importers
-        imp_group = QGroupBox("Step 2 — Import Car or Event Lookup Tables")
+        imp_group = QGroupBox("Step 2: Import Car or Event Lookup Tables")
         imp_lay = QHBoxLayout(imp_group)
         cars_btn = QPushButton("Import Cars (CSV/TSV/TXT/JSON)...")
         cars_btn.clicked.connect(self._import_cars)

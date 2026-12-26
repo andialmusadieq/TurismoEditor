@@ -39,7 +39,7 @@ class SaveDoctorDialog(QDialog):
         self, save: SaveData | GT1SaveData, detected: DetectedSave, parent: QWidget | None = None
     ) -> None:
         super().__init__(parent)
-        self.setWindowTitle(f"Save Doctor — {detected.game_id.value} Health Check")
+        self.setWindowTitle(f"Save Doctor: {detected.game_id.value} Health Check")
         self.resize(740, 420)
         self._save = save
         self._detected = detected
@@ -125,7 +125,7 @@ class BackupHistoryDialog(QDialog):
 
     def __init__(self, save_path: Path, parent: QWidget | None = None) -> None:
         super().__init__(parent)
-        self.setWindowTitle(f"Time-Machine Backups — {save_path.name}")
+        self.setWindowTitle(f"Time-Machine Backups: {save_path.name}")
         self.resize(640, 380)
         self._save_path = save_path
         self.restored = False

@@ -9,9 +9,9 @@ GT1_EXPECTED_SLOT_SIZE = GT1_BLOCK_COUNT * MC_BLOCK_SIZE  # 40,960 bytes (0xA000
 
 # Verified via SerialStation
 GT1_SERIAL_TO_REGION: dict[str, str] = {
-    # North America (NTSC-U) — Original & Greatest Hits
+    # North America (NTSC-U): Original & Greatest Hits
     "SCUS-94194": "US",
-    # Europe / Australia (PAL) — Original & Platinum
+    # Europe / Australia (PAL): Original & Platinum
     "SCES-00984": "EU",
     # Japan & Asia (NTSC-J)
     "SCPS-10045": "JP",  # Original

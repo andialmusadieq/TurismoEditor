@@ -366,9 +366,7 @@ class GT1EditorWidget(QTabWidget):
         root.addWidget(splitter, 1)
         self.addTab(page, "Garage")
 
-    # ------------------------------------------------------------------
-    # Tab 3: Licenses (B, A, IA × 8 tests — clickable medal pills!)
-    # ------------------------------------------------------------------
+    # Tab 3: Licenses (B, A, IA x 8 tests)
     def _build_licenses_tab(self) -> None:
         page = QWidget()
         root = QVBoxLayout(page)

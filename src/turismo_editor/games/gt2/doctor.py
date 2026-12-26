@@ -166,7 +166,7 @@ def _check_machine_tests(save: SaveData, detected: DetectedSave | None) -> list[
                 code="MACHINE_TEST_BUG_RISK",
                 severity=Severity.INFO if is_non_us else Severity.WARNING,
                 title=(
-                    "Machine Test Full (Info — Non-US Save)"
+                    "Machine Test Full (Info: Non-US Save)"
                     if is_non_us
                     else "Machine Test Full (v1.0/v1.1 Garage Bug Risk)"
                 ),

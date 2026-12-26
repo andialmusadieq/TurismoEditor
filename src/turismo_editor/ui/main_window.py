@@ -397,7 +397,7 @@ class MainWindow(QMainWindow):
             on_recent_clicked=self.open_file,
         )
 
-        # GT2 pages (sub-stack driven cleanly by left sidebar — no nested tab clutter!)
+        # GT2 pages switched from the left sidebar
         self.career_tab = CareerTab(self._mark_dirty)
         self.garage_tab = GarageTab(self._mark_dirty, stockyard_db=self._stockyard)
         self.licenses_tab = LicensesTab(self._mark_dirty)
@@ -431,7 +431,7 @@ class MainWindow(QMainWindow):
         shell.addLayout(main_col, 1)
 
         self.statusBar().showMessage(
-            "Ready — drag & drop a PS1 save (.mcr, .mcd, .srm, .mc, .gme, .mcs, .sc, .psv) to begin."
+            "Ready. Drag & drop a PS1 save (.mcr, .mcd, .srm, .mc, .gme, .mcs, .sc, .psv) to begin."
         )
 
     def _refresh_nav_icons(self) -> None:
@@ -609,7 +609,7 @@ class MainWindow(QMainWindow):
         base = "Turismo Editor"
         if self._container and self._container.path:
             star = " *" if (self._dirty or self._card_dirty) else ""
-            self.setWindowTitle(f"{base} — {self._container.path.name}{star}")
+            self.setWindowTitle(f"{base} - {self._container.path.name}{star}")
             self.file_label.setText(self._container.path.name + star)
             save_lbl = tr("btn_save", self._settings.language)
             self.save_btn.setText(f" {save_lbl} *" if (self._dirty or self._card_dirty) else f" {save_lbl}")
@@ -646,7 +646,7 @@ class MainWindow(QMainWindow):
         if self._container is not None:
             self._detected_saves = self._registry.scan_container(self._container)
             self._populate_slot_combo()
-        self.toast.show_message("Memory card updated in memory — remember to Save.", "warn")
+        self.toast.show_message("Memory card updated in memory. Remember to Save.", "warn")
 
     def _jump_to_card_entry(self, entry_index: int) -> None:
         for idx, det in enumerate(self._detected_saves):
@@ -875,7 +875,7 @@ class MainWindow(QMainWindow):
             else:
                 self._load_gt2_into_tabs(detected, self._save_data)
             self._mark_dirty()
-            self.toast.show_message("Save Doctor repairs applied — remember to Save.", "ok")
+            self.toast.show_message("Save Doctor repairs applied. Remember to Save.", "ok")
 
     def _open_diff(self) -> None:
         if self._save_data is None or self._baseline_save_bytes is None:
@@ -1147,7 +1147,7 @@ class MainWindow(QMainWindow):
         if len(folders) == 1:
             start_dir = str(folders[0].path)
         else:
-            choices = [f"{f.name} — {f.path}" for f in folders]
+            choices = [f"{f.name}: {f.path}" for f in folders]
             picked, ok = QInputDialog.getItem(
                 self, "Select Emulator Memcard Folder", "Detected folders:", choices, 0, False
             )

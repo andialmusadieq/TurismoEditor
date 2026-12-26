@@ -816,11 +816,11 @@ class GarageTab(QWidget):
             )
         elif override:
             self._compat_info_label.setText(
-                "Hybrid override active — all 49 Tune Shop parts unlocked for editing."
+                "Hybrid override active: all 49 Tune Shop parts unlocked for editing."
             )
         else:
             self._compat_info_label.setText(
-                f"Per-car compatibility mask active — {locked_count} incompatible part(s) greyed out."
+                f"Per-car compatibility mask active: {locked_count} incompatible part(s) greyed out."
             )
 
     def _set_detail_enabled(self, enabled: bool) -> None:

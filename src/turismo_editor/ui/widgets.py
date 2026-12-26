@@ -307,7 +307,7 @@ class WelcomeDropZone(QWidget):
         self._recent_hdr = hdr
         self._recent_lay.addWidget(hdr)
         for path in paths[:5]:
-            btn = QPushButton(f"{path.name}   —   {path.parent.name}")
+            btn = QPushButton(f"{path.name}   |   {path.parent.name}")
             btn.setToolTip(str(path))
             btn.clicked.connect(lambda _=False, target=path: self._on_recent_clicked(target))
             self._recent_lay.addWidget(btn)
@@ -351,7 +351,7 @@ class BlockMapWidget(QWidget):
             color = _CHAIN_COLORS[idx % len(_CHAIN_COLORS)]
             for pos, blk in enumerate(entry.block_indices):
                 tag = f"{idx + 1}.{pos + 1}"
-                tip = f"Block {blk}: {entry.serial} ({entry.filename}) — part {pos + 1}/{len(entry.block_indices)}"
+                tip = f"Block {blk}: {entry.serial} ({entry.filename}), part {pos + 1}/{len(entry.block_indices)}"
                 info[blk] = (color, tag, tip)
         return info
 

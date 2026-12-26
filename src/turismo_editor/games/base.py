@@ -40,7 +40,7 @@ class DetectedSave:
         mode = "" if self.editable else " [Read-Only]"
         if self.entry.block_indices:
             blocks = ",".join(str(b) for b in self.entry.block_indices)
-            return f"[{badge}] Blocks {blocks} — {self.entry.serial} [{self.region}]{mode}"
+            return f"[{badge}] Blocks {blocks} | {self.entry.serial} [{self.region}]{mode}"
         return f"[{badge}] {self.entry.serial} [{self.region}]{mode}"
 
 

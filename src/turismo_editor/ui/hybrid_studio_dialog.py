@@ -165,7 +165,7 @@ class HybridStudioDialog(QDialog):
         ov_group = QGroupBox("3. Fine-Tune / Searchable ID Overrides")
         ov_form = QFormLayout(ov_group)
         code_choices = (
-            [f"{code} — {info['name']}" for code, info in sorted(self._profile.cars.items()) if info.get("name")]
+            [f"{code} - {info['name']}" for code, info in sorted(self._profile.cars.items()) if info.get("name")]
             if (self._profile and self._profile.cars)
             else []
         )
@@ -176,7 +176,7 @@ class HybridStudioDialog(QDialog):
                 comp = QCompleter(code_choices, self)
                 comp.setCaseSensitivity(Qt.CaseSensitivity.CaseInsensitive)
                 comp.setFilterMode(Qt.MatchFlag.MatchContains)
-                comp.activated.connect(lambda text, e=edit: e.setText(text.split(" — ")[0].strip()))
+                comp.activated.connect(lambda text, e=edit: e.setText(text.split(" - ")[0].strip()))
                 edit.setCompleter(comp)
         self.wheel_edit = QLineEdit()
         self.power_mult_spin = QSpinBox()
@@ -287,8 +287,8 @@ class HybridStudioDialog(QDialog):
     def _apply_manual_overrides(self) -> None:
         if self._loading:
             return
-        self._preview_car.car_id = self.car_id_edit.text().split(" — ")[0].strip()
-        self._preview_car.body_id = self.body_id_edit.text().split(" — ")[0].strip()
+        self._preview_car.car_id = self.car_id_edit.text().split(" - ")[0].strip()
+        self._preview_car.body_id = self.body_id_edit.text().split(" - ")[0].strip()
         self._preview_car.wheel_code = self.wheel_edit.text().strip()
         self._preview_car.power_multiplier = self.power_mult_spin.value()
         self._preview_car.displayed_power = self.disp_hp_spin.value()

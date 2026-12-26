@@ -34,7 +34,7 @@ class StockyardDialog(QDialog):
 
     def __init__(self, db: StockyardDB, parent: QWidget | None = None) -> None:
         super().__init__(parent)
-        self.setWindowTitle("External Stockyard — Unlimited GT2 Car Library")
+        self.setWindowTitle("External Stockyard: Unlimited GT2 Car Library")
         self.resize(820, 460)
         self._db = db
         self._entries = []

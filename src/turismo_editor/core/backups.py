@@ -24,7 +24,7 @@ class BackupSnapshot:
     @property
     def display_label(self) -> str:
         stamp = self.created_at.strftime("%Y-%m-%d %H:%M:%S")
-        return f"{stamp}  ({self.size_bytes:,} bytes)  —  {self.backup_path.name}"
+        return f"{stamp}  ({self.size_bytes:,} bytes)  |  {self.backup_path.name}"
 
 
 def backup_folder_for(save_path: Path) -> Path:

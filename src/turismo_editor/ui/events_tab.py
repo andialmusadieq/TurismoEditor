@@ -149,7 +149,7 @@ class _BadgeComboDelegate(QStyledItemDelegate):
 
 
 class _EventsTableModel(QAbstractTableModel):
-    """Virtual model for all 248 GT Mode events — zero embedded widget overhead."""
+    """Virtual table model for all 248 GT Mode events."""
 
     def __init__(self, on_changed: Callable[[], None], parent: QWidget | None = None) -> None:
         super().__init__(parent)
