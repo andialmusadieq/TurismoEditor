@@ -1,5 +1,10 @@
 # Turismo Editor (`0.1.0-alpha`)
 
+[![CI](https://github.com/andialmusadieq/TurismoEditor/actions/workflows/ci.yml/badge.svg)](https://github.com/andialmusadieq/TurismoEditor/actions/workflows/ci.yml)
+[![Latest Release](https://img.shields.io/github/v/release/andialmusadieq/TurismoEditor?label=release)](https://github.com/andialmusadieq/TurismoEditor/releases)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![MIT License](https://img.shields.io/github/license/andialmusadieq/TurismoEditor)](LICENSE)
+
 Desktop save game editor and PS1 memory card tool for **Gran Turismo 1 & 2**, built with Python and PySide6.
 
 **Download:** Grab the latest standalone Windows executable from [GitHub Releases](https://github.com/andialmusadieq/TurismoEditor/releases).
