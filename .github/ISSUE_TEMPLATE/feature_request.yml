@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Turismo Editor
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      placeholder: "What are you trying to do that is missing or awkward right now?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      placeholder: "Describe the feature, UI behavior, or format support you have in mind."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Extra context
+      description: Optional game version, offset notes, references, or screenshots.
+    validations:
+      required: false

@@ -1,0 +1,93 @@
+name: Bug report
+description: Report a bug in Turismo Editor
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not upload ROMs, BIOS files, or unrelated game saves.
+
+  - type: input
+    id: version
+    attributes:
+      label: Turismo Editor version
+      placeholder: "0.1.0-alpha (source or .exe)"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11 / Ubuntu 24.04 / macOS 15"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game and region
+      options:
+        - GT2 US
+        - GT2 EU
+        - GT2 JP
+        - GT2 mod / custom profile
+        - GT1 US
+        - GT1 EU
+        - GT1 JP
+        - PS1 Memory Card Browser (general)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Save or card format
+      options:
+        - .mcr
+        - .mcd
+        - .srm
+        - .mc
+        - .gme
+        - .mcs
+        - .sc
+        - .psv
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: emulator
+    attributes:
+      label: Emulator or hardware
+      placeholder: "DuckStation / RetroArch / ePSXe / Mednafen / PS1"
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open save file
+        2. Go to tab ...
+        3. Click ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs actual behavior
+      placeholder: "Describe what you expected and what happened instead."
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      description: Optional excerpt from logs/turismo_editor.log or terminal traceback.
+      render: text
+    validations:
+      required: false

@@ -73,6 +73,7 @@ Outputs `dist\TurismoEditor.exe` (~26 MB, standalone one-file build with `PerMon
 
 ## Notes
 
+- Runs 100% offline: no telemetry, cookies, accounts, or network requests.
 - Always keep a backup of your original save files before editing.
 - Independent fan project, not affiliated with Sony Interactive Entertainment or Polyphony Digital. No ROMs, BIOS files, or game assets are included.
 - Licensed under the [MIT License](LICENSE). Packaged builds bundle PySide6/Qt (LGPLv3).
