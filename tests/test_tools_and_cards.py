@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import sqlite3
+import struct
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-import struct
+
+import pytest
 
 from turismo_editor.containers import (
     MC_BLOCK_SIZE,
@@ -16,6 +19,7 @@ from turismo_editor.containers.ps1_icons import ICON_HEIGHT, ICON_WIDTH, decode_
 from turismo_editor.core.backups import create_snapshot, list_snapshots, restore_snapshot
 from turismo_editor.core.history import UndoStack
 from turismo_editor.core.stockyard import (
+    SCHEMA_VERSION,
     StockyardDB,
     export_car_build_card_json,
     import_car_build_card_json,
@@ -177,7 +181,13 @@ def test_diff_and_settings_round_trip() -> None:
 
 def test_stockyard_sqlite_and_json_build_card(tmp_path: Path) -> None:
     db = StockyardDB(tmp_path / "stockyard.db")
-    car = GarageCar(car_id="tyt1r", body_id="tyt1r", displayed_power=512, displayed_weight=1100, car_value=80000)
+    car = GarageCar(
+        car_id="tyt1r",
+        body_id="tyt1r",
+        displayed_power=512,
+        displayed_weight=1100,
+        car_value=80000,
+    )
     car_id = db.add_gt2_car(car, label="Supra Drift", tags="drift,toyota", notes="Test tune")
     assert db.list_cars(query="drift")[0].id == car_id
     assert db.list_cars(query="rally") == []
@@ -190,3 +200,39 @@ def test_stockyard_sqlite_and_json_build_card(tmp_path: Path) -> None:
 
     db.delete_car(car_id)
     assert db.list_cars() == []
+
+
+def test_stockyard_schema_version_and_backup(tmp_path: Path) -> None:
+    db_path = tmp_path / "stockyard.db"
+    db = StockyardDB(db_path)
+    assert db.schema_version() == SCHEMA_VERSION
+
+    car = GarageCar(
+        car_id="tyt1r",
+        body_id="tyt1r",
+        displayed_power=400,
+        displayed_weight=1200,
+        car_value=50000,
+    )
+    added_id = db.add_gt2_car(car, label="Backup Test")
+
+    backup_path = tmp_path / "backups" / "stockyard_backup.db"
+    result = db.backup_db(backup_path)
+    assert result == backup_path.resolve()
+    assert backup_path.is_file()
+
+    with pytest.raises(ValueError):
+        db.backup_db(db_path)
+
+    restored = StockyardDB(backup_path)
+    assert restored.schema_version() == SCHEMA_VERSION
+    assert restored.get_car(added_id) is not None
+    assert restored.get_car(added_id).raw_bytes == car.to_bytes()
+
+    newer_path = tmp_path / "newer.db"
+    conn = sqlite3.connect(str(newer_path))
+    conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION + 1}")
+    conn.commit()
+    conn.close()
+    with pytest.raises(RuntimeError, match="newer than supported"):
+        StockyardDB(newer_path)

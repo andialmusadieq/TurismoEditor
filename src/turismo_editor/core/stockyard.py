@@ -3,18 +3,21 @@
 from __future__ import annotations
 
 import base64
+import json
+import os
+import sqlite3
+import tempfile
 from contextlib import closing
 from dataclasses import dataclass
 from datetime import datetime, timezone
-import json
 from pathlib import Path
-import sqlite3
 
 from turismo_editor.containers.ps1_card import atomic_write_bytes
 from turismo_editor.core.settings import get_app_data_dir
 from turismo_editor.games.gt2.models import GARAGE_CAR_SIZE, GarageCar
 
 DEFAULT_STOCKYARD_PATH = get_app_data_dir() / "stockyard.db"
+SCHEMA_VERSION = 1
 
 
 @dataclass(frozen=True)
@@ -48,6 +51,12 @@ class StockyardDB:
 
     def _init_schema(self) -> None:
         with closing(self._connect()) as conn, conn:
+            current_version = int(conn.execute("PRAGMA user_version").fetchone()[0])
+            if current_version > SCHEMA_VERSION:
+                raise RuntimeError(
+                    f"Stockyard database schema version {current_version} is newer "
+                    f"than supported version {SCHEMA_VERSION}."
+                )
             conn.execute(
                 """
                 CREATE TABLE IF NOT EXISTS stockyard_cars (
@@ -66,7 +75,31 @@ class StockyardDB:
                 )
                 """
             )
+            if current_version < SCHEMA_VERSION:
+                conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
             conn.commit()
+
+    def schema_version(self) -> int:
+        with closing(self._connect()) as conn:
+            return int(conn.execute("PRAGMA user_version").fetchone()[0])
+
+    def backup_db(self, dest_path: Path) -> Path:
+        """Write an atomic snapshot of the SQLite database to dest_path."""
+        target = dest_path.resolve()
+        if target == self.db_path.resolve():
+            raise ValueError("Backup destination must differ from the active database path.")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        fd, tmp_name = tempfile.mkstemp(prefix=".stockyard_bak_", suffix=".db", dir=str(target.parent))
+        os.close(fd)
+        tmp_path = Path(tmp_name)
+        try:
+            with closing(self._connect()) as src, closing(sqlite3.connect(str(tmp_path))) as dst:
+                src.backup(dst)
+            os.replace(tmp_path, target)
+        except Exception:
+            tmp_path.unlink(missing_ok=True)
+            raise
+        return target
 
     def add_gt2_car(
         self, car: GarageCar, label: str = "", tags: str = "", notes: str = ""
