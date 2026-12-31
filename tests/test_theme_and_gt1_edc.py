@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import random
 import re
+from pathlib import Path
 
 from turismo_editor.core.settings import AppSettings, load_settings, save_settings
 from turismo_editor.games.gt1.checksum import compute_gt1_edc
 from turismo_editor.games.gt2.models import PURCHASED_PART_BITS
-from turismo_editor.ui.garage_tab import PURCHASED_PART_GROUPS, _ADVANCED_PART_KEYS
+from turismo_editor.ui.garage_tab import _ADVANCED_PART_KEYS, PURCHASED_PART_GROUPS
 from turismo_editor.ui.theme import GT2_DARK, GT2_LIGHT, build_stylesheet
 
 
@@ -142,3 +142,31 @@ def test_purchased_part_groups_cover_all_50_bits_once() -> None:
         f"Missing: {set(expected) - set(all_assigned)}, Extra: {set(all_assigned) - set(expected)}"
     )
     assert "unused" not in grouped and "unused" in _ADVANCED_PART_KEYS
+
+
+def test_theme_emblem_and_icon_caches() -> None:
+    import os
+
+    os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+    from PySide6.QtWidgets import QApplication
+
+    from turismo_editor.ui.theme import (
+        _draw_app_emblem_cached,
+        _render_icon_pixmap,
+        draw_app_emblem,
+        make_icon,
+    )
+
+    _ = QApplication.instance() or QApplication([])
+    _draw_app_emblem_cached.cache_clear()
+    _render_icon_pixmap.cache_clear()
+
+    draw_app_emblem(32, dpr=2.0)
+    draw_app_emblem(32, dpr=2.0)
+    emblem_info = _draw_app_emblem_cached.cache_info()
+    assert emblem_info.hits == 1 and emblem_info.misses == 1
+
+    make_icon("garage", "#F7F8FA", 18)
+    make_icon("garage", "#F7F8FA", 18)
+    icon_info = _render_icon_pixmap.cache_info()
+    assert icon_info.hits >= 2 and icon_info.misses >= 1

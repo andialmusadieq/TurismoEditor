@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
+import sys
 from collections.abc import Callable
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
-import sys
 
 from PySide6.QtCore import QPointF, QRectF, Qt
 from PySide6.QtGui import QColor, QIcon, QImage, QPainter, QPainterPath, QPalette, QPen, QPixmap
@@ -802,9 +803,8 @@ def _load_logo_image() -> QImage:
     return _LOGO_IMAGE_CACHE
 
 
-def draw_app_emblem(size: int = 128, dpr: float | None = None) -> QPixmap:
-    """Render the official 'TE' Kinetic Monogram emblem at physical HiDPI resolution."""
-    scale = active_dpr() if dpr is None else max(1.0, float(dpr))
+@lru_cache(maxsize=32)
+def _draw_app_emblem_cached(size: int, scale: float) -> QPixmap:
     phys = max(1, round(size * scale))
     src = _load_logo_image()
     if not src.isNull():
@@ -825,10 +825,20 @@ def draw_app_emblem(size: int = 128, dpr: float | None = None) -> QPixmap:
     painter.setRenderHint(QPainter.RenderHint.Antialiasing)
     painter.setBrush(QColor("#08090C"))
     painter.setPen(QPen(QColor("#777EA4"), max(1.0, phys * 0.02)))
-    painter.drawRoundedRect(QRectF(phys * 0.03, phys * 0.03, phys * 0.94, phys * 0.94), phys * 0.22, phys * 0.22)
+    painter.drawRoundedRect(
+        QRectF(phys * 0.03, phys * 0.03, phys * 0.94, phys * 0.94),
+        phys * 0.22,
+        phys * 0.22,
+    )
     painter.end()
     pm.setDevicePixelRatio(scale)
     return pm
+
+
+def draw_app_emblem(size: int = 128, dpr: float | None = None) -> QPixmap:
+    """Render the official 'TE' Kinetic Monogram emblem at physical HiDPI resolution."""
+    scale = round(active_dpr() if dpr is None else max(1.0, float(dpr)), 2)
+    return _draw_app_emblem_cached(int(size), scale)
 
 
 def _draw_overview(p: QPainter, s: float, _color: str) -> None:
@@ -948,6 +958,7 @@ _ICON_DRAWERS: dict[str, Callable[[QPainter, float, str], None]] = {
 }
 
 
+@lru_cache(maxsize=256)
 def _render_icon_pixmap(kind: str, color: str, size: int, dpr: float) -> QPixmap:
     phys = max(1, round(size * dpr))
     pm = QPixmap(phys, phys)
