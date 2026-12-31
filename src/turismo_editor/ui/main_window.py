@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import logging
-from pathlib import Path
 import struct
+from pathlib import Path
 
 from PySide6.QtCore import QSize, QTimer
 from PySide6.QtGui import QAction, QCloseEvent, QDragEnterEvent, QDropEvent
@@ -44,7 +44,8 @@ from turismo_editor.games.base import DetectedSave, GameId
 from turismo_editor.games.gt1.diff import diff_gt1_save_data
 from turismo_editor.games.gt1.models import GT1SaveData
 from turismo_editor.games.gt2.diff import diff_save_data
-from turismo_editor.games.gt2.models import GarageCar, SaveData as GT2SaveData
+from turismo_editor.games.gt2.models import GarageCar
+from turismo_editor.games.gt2.models import SaveData as GT2SaveData
 from turismo_editor.games.gt2.profiles import SaveProfile, load_all_profiles, pick_default_profile
 from turismo_editor.games.registry import GameRegistry
 from turismo_editor.ui.about_dialog import AboutDialog
@@ -63,7 +64,13 @@ from turismo_editor.ui.gt1_editor import GT1EditorWidget
 from turismo_editor.ui.licenses_tab import LicensesTab
 from turismo_editor.ui.profile_extractor_dialog import ProfileExtractorDialog
 from turismo_editor.ui.settings_tab import SettingsTab
-from turismo_editor.ui.theme import build_qt_palette, build_stylesheet, draw_app_emblem, get_palette, make_icon
+from turismo_editor.ui.theme import (
+    build_qt_palette,
+    build_stylesheet,
+    draw_app_emblem,
+    get_palette,
+    make_icon,
+)
 from turismo_editor.ui.widgets import StatusPill, ToastBanner, WelcomeDropZone
 
 FILE_FILTER = (
@@ -264,7 +271,7 @@ class MainWindow(QMainWindow):
         self._nav_group = QButtonGroup(self)
         self._nav_group.setExclusive(True)
         self._nav_buttons: dict[str, QPushButton] = {}
-        for key, label, icon_kind in (
+        for key, label, _icon_kind in (
             ("overview", "Overview && Career", "overview"),
             ("garage", "Garage", "garage"),
             ("licenses", "Licenses", "licenses"),
@@ -561,9 +568,12 @@ class MainWindow(QMainWindow):
         else:
             mapping = {"overview": 0, "garage": 1, "licenses": 2, "events": 3, "settings": 4}
             idx = mapping.get(key, 0)
-            if idx == 0 and isinstance(self._save_data, GT2SaveData):
-                if self._commit_tabs_to_model(silent=True):
-                    self.career_tab.refresh_dashboard(self._save_data)
+            if (
+                idx == 0
+                and isinstance(self._save_data, GT2SaveData)
+                and self._commit_tabs_to_model(silent=True)
+            ):
+                self.career_tab.refresh_dashboard(self._save_data)
             self.gt2_stack.setCurrentIndex(idx)
             self.content_stack.setCurrentIndex(1)
 

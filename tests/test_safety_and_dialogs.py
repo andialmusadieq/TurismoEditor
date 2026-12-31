@@ -2,14 +2,13 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
 import json
 import os
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-import tomllib
 
 import pytest
-from PySide6.QtCore import Qt
+import tomllib
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 import turismo_editor
@@ -19,7 +18,13 @@ from turismo_editor.core.emulator_paths import detect_emulator_memcard_folders
 from turismo_editor.core.history import UndoStack
 from turismo_editor.core.i18n import _STRINGS
 from turismo_editor.core.logging_utils import setup_logging
-from turismo_editor.core.settings import AppSettings, get_settings_path, load_settings, reset_settings_to_default, save_settings
+from turismo_editor.core.settings import (
+    AppSettings,
+    get_settings_path,
+    load_settings,
+    reset_settings_to_default,
+    save_settings,
+)
 from turismo_editor.core.stockyard import StockyardDB, import_car_build_card_json
 from turismo_editor.games.gt2.models import EQUIPPED_PART_FIELDS, GARAGE_CAR_SIZE, GarageCar
 from turismo_editor.games.gt2.profiles import load_all_profiles
@@ -53,6 +58,7 @@ def test_version_locked_to_0_1_0_alpha() -> None:
 
 def test_hidpi_assets_and_manifest(qapp: QApplication) -> None:
     from PySide6.QtGui import QImage
+
     from turismo_editor.ui.theme import draw_app_emblem
 
     logo = QImage(str(REPO_ROOT / "src" / "turismo_editor" / "data" / "turismo_logo.png"))

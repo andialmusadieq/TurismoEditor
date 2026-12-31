@@ -7,8 +7,8 @@ import csv
 import io
 import json
 import logging
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable
 
 from PySide6.QtWidgets import (
     QAbstractItemView,
@@ -1128,9 +1128,11 @@ class GarageTab(QWidget):
         return [copy.deepcopy(c) for c in self._cars]
 
     def apply_to(self, save: SaveData) -> bool:
-        if self._current_index >= 0:
-            if not self._commit_fields_to_car(self._cars[self._current_index]):
-                return False
+        if (
+            self._current_index >= 0
+            and not self._commit_fields_to_car(self._cars[self._current_index])
+        ):
+            return False
         save.cars = [copy.deepcopy(c) for c in self._cars]
         return True
 

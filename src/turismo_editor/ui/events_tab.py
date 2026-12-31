@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 from PySide6.QtCore import (
     QAbstractTableModel,
@@ -39,6 +40,8 @@ from turismo_editor.games.gt2.models import (
 )
 from turismo_editor.games.gt2.profiles import SaveProfile
 from turismo_editor.ui.theme import ThemePalette, get_palette
+
+_INVALID_INDEX = QModelIndex()
 
 EVENT_RESULT_OPTIONS: tuple[tuple[str, int], ...] = (
     ("None", int(EventResult.NONE)),
@@ -164,10 +167,10 @@ class _EventsTableModel(QAbstractTableModel):
         self._palette = get_palette(theme)
         self.dataChanged.emit(self.index(0, 0), self.index(EVENT_COUNT - 1, 1), [Qt.ItemDataRole.ForegroundRole])
 
-    def rowCount(self, _parent: QModelIndex = QModelIndex()) -> int:
+    def rowCount(self, _parent: QModelIndex = _INVALID_INDEX) -> int:
         return EVENT_COUNT
 
-    def columnCount(self, _parent: QModelIndex = QModelIndex()) -> int:
+    def columnCount(self, _parent: QModelIndex = _INVALID_INDEX) -> int:
         return 3
 
     def headerData(self, section: int, orientation: Qt.Orientation, role: int = Qt.ItemDataRole.DisplayRole) -> Any:
@@ -275,10 +278,10 @@ class _ArcadeTableModel(QAbstractTableModel):
         self.labels: list[str] = [f"Track #{i:02d}" for i in range(ARCADE_TRACK_COUNT)]
         self._name_map = {val: text for text, val in ARCADE_RESULT_OPTIONS}
 
-    def rowCount(self, _parent: QModelIndex = QModelIndex()) -> int:
+    def rowCount(self, _parent: QModelIndex = _INVALID_INDEX) -> int:
         return ARCADE_TRACK_COUNT
 
-    def columnCount(self, _parent: QModelIndex = QModelIndex()) -> int:
+    def columnCount(self, _parent: QModelIndex = _INVALID_INDEX) -> int:
         return 2
 
     def headerData(self, section: int, orientation: Qt.Orientation, role: int = Qt.ItemDataRole.DisplayRole) -> Any:

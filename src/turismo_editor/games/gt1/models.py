@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
+import struct
 from dataclasses import dataclass, field
 from enum import IntEnum
-import struct
 
 from .checksum import GT1_EDC_RELATIVE_TO_DATA, GT1_SAVE_DATA_SIZE
 
@@ -129,7 +129,7 @@ class GT1GarageCar:
         car_id = raw_index - 1 if raw_index > 0 else -1
 
         part_vals = struct.unpack_from(f"<{len(GT1_PART_FIELDS)}H", data, 0x04)
-        parts = dict(zip(GT1_PART_FIELDS, part_vals))
+        parts = dict(zip(GT1_PART_FIELDS, part_vals, strict=True))
         gear_ratios = list(struct.unpack_from("<8H", data, 0x2E))
 
         gear_count, wastegate = struct.unpack_from("<2B", data, 0x3E)

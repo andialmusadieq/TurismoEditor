@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
 import copy
 import logging
+from collections.abc import Callable
 from pathlib import Path
 
 from PySide6.QtWidgets import (
@@ -26,7 +26,8 @@ from turismo_editor.games.base import GameId
 from turismo_editor.games.gt1.diff import diff_gt1_save_data
 from turismo_editor.games.gt1.models import GT1SaveData
 from turismo_editor.games.gt2.diff import diff_save_data
-from turismo_editor.games.gt2.models import GarageCar, SaveData as GT2SaveData
+from turismo_editor.games.gt2.models import GarageCar
+from turismo_editor.games.gt2.models import SaveData as GT2SaveData
 from turismo_editor.games.gt2.profiles import SaveProfile
 from turismo_editor.games.registry import GameRegistry
 

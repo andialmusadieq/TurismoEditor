@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
 import copy
 import csv
 import io
+from collections.abc import Callable
 from pathlib import Path
 
 from PySide6.QtCore import Qt
@@ -278,15 +278,31 @@ class GT1EditorWidget(QTabWidget):
         id_lay = QVBoxLayout(id_host)
         id_group = QGroupBox("Car Identity && State (GT1)")
         id_form = QFormLayout(id_group)
-        self.car_id_spin = QSpinBox(); self.car_id_spin.setRange(-1, 4094)
-        self.car_color_spin = QSpinBox(); self.car_color_spin.setRange(0, 15)
-        self.car_price_spin = QSpinBox(); self.car_price_spin.setRange(0, 2_000_000_000); self.car_price_spin.setSingleStep(10000); self.car_price_spin.setGroupSeparatorShown(True)
-        self.car_adj_spin = QSpinBox(); self.car_adj_spin.setRange(-32768, 32767)
-        self.car_dirt_spin = QSpinBox(); self.car_dirt_spin.setRange(0, 65535)
+        self.car_id_spin = QSpinBox()
+        self.car_id_spin.setRange(-1, 4094)
+        self.car_color_spin = QSpinBox()
+        self.car_color_spin.setRange(0, 15)
+        self.car_price_spin = QSpinBox()
+        self.car_price_spin.setRange(0, 2_000_000_000)
+        self.car_price_spin.setSingleStep(10000)
+        self.car_price_spin.setGroupSeparatorShown(True)
+        self.car_adj_spin = QSpinBox()
+        self.car_adj_spin.setRange(-32768, 32767)
+        self.car_dirt_spin = QSpinBox()
+        self.car_dirt_spin.setRange(0, 65535)
         self.car_special_spin = _spin_u8()
         self.car_gears_count_spin = _spin_u8()
         self.car_wastegate_spin = _spin_u8()
-        for sp in (self.car_id_spin, self.car_color_spin, self.car_price_spin, self.car_adj_spin, self.car_dirt_spin, self.car_special_spin, self.car_gears_count_spin, self.car_wastegate_spin):
+        for sp in (
+            self.car_id_spin,
+            self.car_color_spin,
+            self.car_price_spin,
+            self.car_adj_spin,
+            self.car_dirt_spin,
+            self.car_special_spin,
+            self.car_gears_count_spin,
+            self.car_wastegate_spin,
+        ):
             sp.valueChanged.connect(self._on_car_field_changed)
         id_form.addRow("Car DB Index (0-based, -1 = empty):", self.car_id_spin)
         id_form.addRow("Color Index (0..15):", self.car_color_spin)
@@ -301,7 +317,9 @@ class GT1EditorWidget(QTabWidget):
         parts_group = QGroupBox("Equipped Parts (1-based ID, 0 = stock/none)")
         parts_grid = QGridLayout(parts_group)
         for idx, pname in enumerate(GT1_PART_FIELDS):
-            spin = QSpinBox(); spin.setRange(0, 65535); spin.valueChanged.connect(self._on_car_field_changed)
+            spin = QSpinBox()
+            spin.setRange(0, 65535)
+            spin.valueChanged.connect(self._on_car_field_changed)
             self._part_spins[pname] = spin
             r, c = divmod(idx, 3)
             parts_grid.addWidget(QLabel(pname.replace("_", " ").title() + ":"), r, c * 2)
@@ -321,7 +339,9 @@ class GT1EditorWidget(QTabWidget):
         gears_v = QVBoxLayout(gears_group)
         gears_grid = QGridLayout()
         for g in range(8):
-            spin = QSpinBox(); spin.setRange(0, 65535); spin.valueChanged.connect(self._on_car_field_changed)
+            spin = QSpinBox()
+            spin.setRange(0, 65535)
+            spin.valueChanged.connect(self._on_car_field_changed)
             self._gear_spins.append(spin)
             r, c = divmod(g, 4)
             gears_grid.addWidget(QLabel(f"G{g}:"), r, c * 2)
@@ -701,7 +721,10 @@ class GT1EditorWidget(QTabWidget):
         if len(self._cars) <= 1:
             return
         self._commit_current_car_fields()
-        paired = sorted(zip(self._cars, self._prices), key=lambda pair: (pair[0].car_id, pair[0].color))
+        paired = sorted(
+            zip(self._cars, self._prices, strict=True),
+            key=lambda pair: (pair[0].car_id, pair[0].color),
+        )
         self._cars = [p[0] for p in paired]
         self._prices = [p[1] for p in paired]
         self._rebuild_car_list(0)

@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import struct
+from pathlib import Path
 
 from turismo_editor.containers import (
     MC_BLOCK_SIZE,
@@ -23,7 +23,6 @@ from turismo_editor.containers.ps1_card import (
 )
 from turismo_editor.games.base import DetectedSave, GameId
 from turismo_editor.games.gt1 import (
-    GT1_EDC_RELATIVE_TO_SC,
     GT1_GARAGE_CAR_SIZE,
     GT1_MAX_CREDITS,
     GT1_SAVE_DATA_SIZE,

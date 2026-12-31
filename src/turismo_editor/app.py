@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
+import contextlib
 import ctypes
 import logging
-from pathlib import Path
 import sys
+from pathlib import Path
 
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QIcon
@@ -20,11 +21,9 @@ from turismo_editor.ui.theme import draw_app_emblem
 def _enable_per_monitor_dpi() -> None:
     """Request Per-Monitor V2 DPI awareness before QApplication initializes."""
     if sys.platform == "win32":
-        try:
-            # DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = -4
+        # DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = -4
+        with contextlib.suppress(AttributeError, OSError):
             ctypes.windll.user32.SetProcessDpiAwarenessContext(ctypes.c_void_p(-4))
-        except (AttributeError, OSError):
-            pass
     QApplication.setHighDpiScaleFactorRoundingPolicy(
         Qt.HighDpiScaleFactorRoundingPolicy.PassThrough
     )

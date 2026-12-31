@@ -7,14 +7,14 @@ unrelated games on the same memory card.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from enum import Enum
 import os
-from pathlib import Path
 import re
 import shutil
 import struct
 import tempfile
+from dataclasses import dataclass, field
+from enum import Enum
+from pathlib import Path
 
 MC_MAGIC = b"MC"
 SC_MAGIC = b"SC"

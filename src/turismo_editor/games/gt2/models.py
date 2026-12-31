@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
+import struct
 from dataclasses import dataclass, field
 from enum import IntEnum
-import struct
 
 from .checksum import SAVE_CRC_RELATIVE_TO_DATA, SAVE_DATA_SIZE
 from .encoding import (
@@ -326,7 +326,7 @@ class GarageCar:
         (wheel_hash,) = struct.unpack_from("<I", data, 0x08)
 
         part_values = struct.unpack_from("<27H", data, 0x0C)
-        equipped_parts = dict(zip(EQUIPPED_PART_FIELDS, part_values))
+        equipped_parts = dict(zip(EQUIPPED_PART_FIELDS, part_values, strict=True))
 
         (power_multiplier,) = struct.unpack_from("<H", data, 0x42)
         gears = struct.unpack_from("<8hH", data, 0x44)

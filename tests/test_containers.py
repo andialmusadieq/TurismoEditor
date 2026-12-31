@@ -2,10 +2,8 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import struct
-
-import pytest
+from pathlib import Path
 
 from turismo_editor.containers import (
     MC_BLOCK_SIZE,

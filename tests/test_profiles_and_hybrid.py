@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import struct
+from pathlib import Path
 
 from turismo_editor.core.profile_extractor import (
     import_cars_into_profile,

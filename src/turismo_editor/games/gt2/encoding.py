@@ -124,9 +124,12 @@ def encode_fixed_string(
     If `preserve_tail_from` is supplied and the decoded text is unchanged, the exact original
     buffer is returned so uninitialized trailing memory bytes stay intact during round-trips.
     """
-    if preserve_tail_from is not None and len(preserve_tail_from) == length:
-        if decode_fixed_string(preserve_tail_from, encoding=encoding) == text:
-            return bytes(preserve_tail_from)
+    if (
+        preserve_tail_from is not None
+        and len(preserve_tail_from) == length
+        and decode_fixed_string(preserve_tail_from, encoding=encoding) == text
+    ):
+        return bytes(preserve_tail_from)
 
     try:
         encoded = text.encode(encoding)

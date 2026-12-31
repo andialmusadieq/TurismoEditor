@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 import struct
+from dataclasses import dataclass
 
 from turismo_editor.containers.ps1_card import SC_HEADER_SIZE, SC_MAGIC
 

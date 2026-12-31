@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import logging
+import sys
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
-import sys
 from types import TracebackType
 
 from turismo_editor.core.settings import get_app_data_dir
